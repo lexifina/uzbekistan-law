@@ -2,52 +2,48 @@
 Boʻlim: BEShINChI BOʻLIM. DAVLAT HOKIMIYATINING TAShKIL ETILIShI
 Bob: XVIII bob. Oʻzbekiston Respublikasi Oliy Majlisi
 
-Oʻzbekiston Respublikasi Oliy Majlisining mutlaq vakolatlari jumlasiga:
+Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birgalikdagi vakolatlari quyidagilardan iborat:
 
 1) Oʻzbekiston Respublikasining Konstitutsiyasini qabul qilish, unga oʻzgartish va qoʻshimchalar kiritish;
 
-2) Oʻzbekiston Respublikasi qonunlarini qabul qilish, unga oʻzgartish va qoʻshimchalar kiritish;
+2) Oʻzbekiston Respublikasining konstitutsiyaviy qonunlarini, qonunlarini qabul qilish, ularga oʻzgartish va qoʻshimchalar kiritish;
 
-3) Oʻzbekiston Respublikasi ichki va tashqi siyosatining asosiy yoʻnalishlarini belgilash va davlat strategik dasturlarini qabul qilish;
+3) Oʻzbekiston Respublikasining referendumini oʻtkazish toʻgʻrisida va uni oʻtkazish sanasini tayinlash haqida qaror qabul qilish;
 
-4) Oʻzbekiston Respublikasining qonun chiqaruvchi, ijro etuvchi va sud hokimiyatlari tizimini va vakolatlarini belgilash;
+4) Oʻzbekiston Respublikasi ichki va tashqi siyosatining asosiy yoʻnalishlarini belgilash hamda davlat strategik dasturlarini qabul qilish;
 
-5) Oʻzbekiston Respublikasi tarkibiga yangi davlat tuzilmalarini qabul qilish va ularning Oʻzbekiston Respublikasi tarkibidan chiqishi haqidagi qarorlarni tasdiqlash;
+5) Oʻzbekiston Respublikasi qonun chiqaruvchi, ijro etuvchi hamda sud hokimiyati organlarining tizimini va vakolatlarini belgilash;
 
-6) boj, valyuta va kredit ishlarini qonun yoʻli bilan tartibga solish;
+6) Oʻzbekiston Respublikasi tarkibiga yangi davlat tuzilmalarini qabul qilish va ularning Oʻzbekiston Respublikasi tarkibidan chiqishi haqidagi qarorlarni tasdiqlash;
 
-7) maʼmuriy-hududiy tuzilish masalalarini qonun yoʻli bilan tartibga solish, Oʻzbekiston Respublikasining chegaralarini oʻzgartirish;
+7) boj, valyuta va kredit ishlarini qonun yoʻli bilan tartibga solish;
 
-8) Vazirlar Mahkamasining taqdimiga binoan Oʻzbekiston Respublikasining budjetini qabul qilish va uning ijrosini nazorat etish, soliqlar va boshqa majburiy toʻlovlarni joriy qilish;
+8) Oʻzbekiston Respublikasi Vazirlar Mahkamasining taqdimiga binoan Oʻzbekiston Respublikasining Davlat budjetini qabul qilish va uning ijrosini nazorat etish;
 
-9) Oʻzbekiston Respublikasi Oliy Majlisiga va mahalliy vakillik organlariga saylov tayinlash; Markaziy saylov komissiyasini tuzish;
+9) soliqlar va boshqa majburiy toʻlovlarni joriy qilish;
 
-10) vakolati tugashi munosabati bilan Oʻzbekiston Respublikasi Prezidenti saylov kunini tayinlash;
+10) Oʻzbekiston Respublikasining maʼmuriy-hududiy tuzilishi masalalarini qonun yoʻli bilan tartibga solish, chegaralarini oʻzgartirish;
 
-11) Oʻzbekiston Respublikasi Oliy Majlisining Raisini va uning oʻrinbosarlarini saylash;
+11) tumanlar, shaharlar, viloyatlarni tashkil etish, tugatish, ularning nomini hamda chegaralarini oʻzgartirish;
 
-12) Oʻzbekiston Respublikasi Konstitutsiyaviy sudini saylash;
+12) davlat mukofotlari va unvonlarini taʼsis etish;
 
-13) Oʻzbekiston Respublikasi Oliy sudini saylash;
+13) Oʻzbekiston Respublikasi Prezidentining vazirliklar, davlat qoʻmitalari va davlat boshqaruvining boshqa organlarini tuzish hamda tugatish toʻgʻrisidagi farmonlarini tasdiqlash;
 
-14) Oʻzbekiston Respublikasining Oliy xoʻjalik sudini saylash;
+14) Oʻzbekiston Respublikasi Markaziy saylov komissiyasini tuzish;
 
-15) Oʻzbekiston Respublikasi Prezidentining taqdimiga muvofiq Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasining raisini tayinlash va vazifasidan ozod etish;
+15) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Bosh vaziri nomzodini koʻrib chiqish va tasdiqlash;
 
-16) Oʻzbekiston Respublikasi Prezidentining Bosh vazir, uning birinchi oʻrinbosari va oʻrinbosarlarini, Vazirlar Mahkamasi aʼzolarini tayinlash va lavozimidan ozod etish toʻgʻrisidagi farmonlarini tasdiqlash;
+16) Oʻzbekiston Respublikasi Oliy Majlisining Inson huquqlari boʻyicha vakili va uning oʻrinbosarini saylash;
 
-17) Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasi Bosh prokurori va uning oʻrinbosarlarini tayinlash va lavozimlaridan ozod etish toʻgʻrisidagi farmonlarini tasdiqlash;
+17) Oʻzbekiston Respublikasi Hisob palatasining hisobotini koʻrib chiqish;
 
-18) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Markaziy banki Boshqaruvining raisini tayinlash va lavozimidan ozod etish;
+18) Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasiga hujum qilinganda yoki tajovuzdan bir-birini mudofaa qilish yuzasidan tuzilgan shartnoma majburiyatlarini bajarish zaruriyati tugʻilganda urush holati eʼlon qilish toʻgʻrisidagi farmonini tasdiqlash;
 
-19) Oʻzbekiston Respublikasi Prezidentining vazirliklar, davlat qoʻmitalari va boshqa davlat boshqaruv organlarini tuzish va tugatish haqidagi farmonlarini tasdiqlash;
+19) Oʻzbekiston Respublikasi Prezidentining umumiy yoki qisman safarbarlik eʼlon qilish, favqulodda holat joriy etish, uning amal qilishini uzaytirish yoki tugatish toʻgʻrisidagi farmonlarini tasdiqlash;
 
-20) Oʻzbekiston Respublikasi Prezidentining umumiy yoki qisman safarbarlik eʼlon qilish, favqulodda holat joriy etish, uning muddatini uzaytirish va toʻxtatish toʻgʻrisidagi farmonlarini tasdiqlash;
+20) xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish;
 
-21) xalqaro shartnomalarni va bitimlarni ratifikatsiya (tasdiqlash) va denonsatsiya (barvaqt toʻxtatish) qilish;
+21) ushbu Konstitutsiyada nazarda tutilgan boshqa vakolatlarni amalga oshirish.
 
-22) davlat mukofotlari va unvonlarini taʼsis etish;
-
-23) tumanlar, shaharlar, viloyatlarni tashkil etish, tugatish, nomini oʻzgartirish va ularning chegaralarini oʻzgartirish;
-
-24) ushbu Konstitutsiyada nazarda tutilgan boshqa vakolatlarni amalga oshirish kiradi.
+Palatalarning birgalikdagi vakolatlariga kiradigan masalalar, qoida tariqasida, avval Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasida, soʻngra Senatida koʻrib chiqiladi.

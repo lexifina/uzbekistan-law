@@ -2,32 +2,28 @@
 Boʻlim: BEShINChI BOʻLIM. DAVLAT HOKIMIYATINING TAShKIL ETILIShI
 Bob: XVIII bob. Oʻzbekiston Respublikasi Oliy Majlisi
 
-Oʻzbekiston Respublikasi Oliy Majlisining Raisi:
+Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi oʻz tarkibidan Qonunchilik palatasining Spikeri va uning oʻrinbosarlarini saylaydi.
 
-1) Oliy Majlis muhokamasiga qoʻyiladigan masalalarni tayyorlashga umumiy rahbarlik qiladi;
+Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi Spikeri va uning oʻrinbosarlari yashirin ovoz berish orqali deputatlar umumiy sonining koʻpchilik ovozi bilan Qonunchilik palatasining vakolati muddatiga saylanadi.
 
-2) Oliy Majlis yigʻilishlarini chaqiradi, Oliy Majlis kun tartibiga kiritiladigan takliflarni qoʻmitalar va komissiyalar raislari bilan birgalikda tayyorlaydi;
+Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi Spikeri yashirin ovoz berish orqali Qonunchilik palatasi deputatlari umumiy sonining uchdan ikki qismidan koʻprogʻining ovozi bilan qabul qilingan Qonunchilik palatasi qaroriga binoan muddatidan ilgari chaqirib olinishi mumkin.
 
-3) Oliy Majlis yigʻilishlarida raislik qiladi;
+Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi Spikeri:
 
-4) Oliy Majlis qoʻmitalari va komissiyalarining faoliyatini muvofiqlashtirib turadi;
+1) Qonunchilik palatasining majlislarini chaqiradi, ularda raislik qiladi;
 
-5) qonunlarning va Oliy Majlis qarorlarining bajarilishini nazorat qilishni tashkil etadi;
+2) Qonunchilik palatasi muhokamasiga kiritiladigan masalalarni tayyorlashga umumiy rahbarlik qiladi;
 
-6) parlamentlararo aloqalarni amalga oshirish ishlariga va xalqaro parlament tashkilotlari ishi bilan bogʻliq guruhlar faoliyatiga rahbarlik qiladi;
+3) Qonunchilik palatasi qoʻmitalari va komissiyalarining faoliyatini muvofiqlashtirib boradi;
 
-7) Oliy Majlis Raisining oʻrinbosarlari, Oliy Majlis qoʻmitalari va komissiyalari raislari etib saylash uchun Oliy Majlisga nomzodlarni taqdim etadi;
+4) Oʻzbekiston Respublikasi qonunlarining va Qonunchilik palatasi qarorlarining ijrosi ustidan nazoratni tashkil etadi;
 
-8) qoʻmitalar va komissiyalar raislarining taklifiga muvofiq qoʻmitalar va komissiyalar tarkibini oʻzgartirib, soʻngra bu oʻzgartishlarni Oliy Majlis tasdigʻiga kiritadi;
+5) parlamentlararo aloqalarni amalga oshirish ishlariga hamda xalqaro parlament tashkilotlari ishi bilan bogʻliq Qonunchilik palatasi guruhlarining faoliyatiga rahbarlik qiladi;
 
-9) Oliy Majlisning matbuot organlari faoliyatiga rahbarlikni amalga oshiradi;
+6) Oʻzbekiston Respublikasi Oliy Majlisining Senati, boshqa davlat organlari, chet davlatlar, xalqaro va oʻzga tashkilotlar bilan oʻzaro munosabatlarda Qonunchilik palatasi nomidan ish koʻradi;
 
-10) Oliy Majlis matbuot organlari nizomlarini va tahrir hayʼati tarkibini hamda ularning ishlashi uchun zarur xarajatlar smetasini tasdiqlaydi;
+7) Qonunchilik palatasi qarorlarini imzolaydi;
 
-11) Oliy Majlisga qarashli matbuot organlari muharrirlarini tayinlaydi va lavozimlaridan ozod qiladi;
+8) ushbu Konstitutsiya va qonun hujjatlarida nazarda tutilgan boshqa vakolatlarni amalga oshiradi.
 
-12) Oliy Majlis deputatlari va devonining ishlashi uchun zarur xarajatlar smetasini tasdiqlaydi;
-
-13) Oʻzbekiston Respublikasi Oliy Majlisining qarorlarini imzolaydi.
-
-Oʻzbekiston Respublikasi Oliy Majlisining Raisi farmoyishlar chiqaradi.
+Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi Spikeri farmoyishlar chiqaradi.

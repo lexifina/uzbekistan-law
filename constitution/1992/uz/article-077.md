@@ -2,10 +2,12 @@
 Boʻlim: BEShINChI BOʻLIM. DAVLAT HOKIMIYATINING TAShKIL ETILIShI
 Bob: XVIII bob. Oʻzbekiston Respublikasi Oliy Majlisi
 
-Oʻzbekiston Respublikasining Oliy Majlisi hududiy saylov okruglari boʻyicha koʻp partiyalilik asosida besh yil muddatga saylanadigan deputatlardan iborat.
+Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi hududiy saylov okruglari boʻyicha koʻp partiyaviylik asosida saylanadigan bir yuz yigirma deputatdan iborat.
 
-> (77-moddaning birinchi qismi Oʻzbekiston Respublikasining 1993-yil 28-dekabrdagi 989-XII-son Qonuni tahririda — Oliy Kengash Axborotnomasi, 1994-y., 1-son, 5-modda)
+Oʻzbekiston Respublikasi Oliy Majlisining Senati hududiy vakillik palatasi boʻlib, Senat aʼzolaridan (senatorlardan) iborat.
 
-Oʻzbekiston Respublikasining Oliy Majlisiga saylanish huquqiga saylov kunigacha 25 yoshga toʻlgan Oʻzbekiston Respublikasining fuqarolari egadirlar.
+Oʻzbekiston Respublikasi Oliy Majlisining Senati aʼzolari Qoraqalpogʻiston Respublikasi Joʻqorgʻi Kengesi, viloyatlar, tumanlar va shaharlar davlat hokimiyati vakillik organlari deputatlarining tegishli qoʻshma majlislarida mazkur deputatlar orasidan yashirin ovoz berish yoʻli bilan Qoraqalpogʻiston Respublikasi, viloyatlar va Toshkent shahridan teng miqdorda — olti kishidan saylanadi. Oʻzbekiston Respublikasi Oliy Majlisi Senatining oʻn olti nafar aʼzosi fan, sanʼat, adabiyot, ishlab chiqarish sohasida hamda davlat va jamiyat faoliyatining boshqa tarmoqlarida katta amaliy tajribaga ega boʻlgan hamda alohida xizmat koʻrsatgan eng obroʻli fuqarolar orasidan Oʻzbekiston Respublikasi Prezidenti tomonidan tayinlanadi.
 
-Deputatlikka nomzodlar oldiga qoʻyiladigan talablar qonun bilan belgilanadi.
+Saylov kuni yigirma besh yoshga toʻlgan hamda kamida besh yil Oʻzbekiston Respublikasi hududida muqim yashayotgan Oʻzbekiston Respublikasi fuqarosi Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati, shuningdek Oʻzbekiston Respublikasi Oliy Majlisining Senati aʼzosi boʻlishi mumkin. Deputatlikka nomzodlarga qoʻyiladigan talablar qonun bilan belgilanadi.
+
+Ayni bir shaxs bir paytning oʻzida Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi boʻlishi mumkin emas.

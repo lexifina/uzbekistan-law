@@ -2,4 +2,8 @@
 Boʻlim: BEShINChI BOʻLIM. DAVLAT HOKIMIYATINING TAShKIL ETILIShI
 Bob: XVIII bob. Oʻzbekiston Respublikasi Oliy Majlisi
 
-Oliy Majlis deputatlariga belgilangan tartibda ularning deputatlik faoliyati bilan bogʻliq boʻlgan xarajatlar qoplanadi. Oliy Majlisda doimiy ishlaydigan deputatlar oʻz vakolatlari davrida boshqa haq toʻlanadigan lavozimni egallashlari va tadbirkorlik faoliyati bilan shugʻullanishlari mumkin emas.
+Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi qonun loyihalarini tayyorlash ishini olib borish, Qonunchilik palatasi muhokamasiga kiritiladigan masalalarni dastlabki tarzda koʻrib chiqish va tayyorlash, Oʻzbekiston Respublikasi qonunlari hamda Qonunchilik palatasi tomonidan qabul qilinadigan qarorlarning ijrosini nazorat qilish uchun oʻz vakolatlari muddatiga Qonunchilik palatasi deputatlari orasidan qoʻmitalarni saylaydi.
+
+Oʻzbekiston Respublikasi Oliy Majlisining Senati Senat muhokamasiga kiritiladigan masalalarni dastlabki tarzda koʻrib chiqish va tayyorlash, Oʻzbekiston Respublikasi qonunlari hamda Senat tomonidan qabul qilinadigan qarorlarning ijrosini nazorat qilish uchun oʻz vakolatlari muddatiga senatorlar orasidan qoʻmitalarni saylaydi.
+
+Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati, zarurat boʻlgan taqdirda, muayyan vazifalarni bajarish uchun deputatlar, senatorlar orasidan komissiyalar tuzadi.

@@ -6,8 +6,10 @@ Sudyalar mustaqildirlar, faqat qonunga boʻysunadilar. Sudyalarning odil sudlovn
 
 Sudyalarning daxlsizligi qonun bilan kafolatlanadi.
 
-Oliy sud va Oliy xoʻjalik sudi raislari va aʼzolari Oliy Majlisning deputati boʻlolmaydilar.
+Sudyalar senator, davlat hokimiyati vakillik organlarining deputati boʻlishi mumkin emas.
 
-Sudyalar, shu jumladan tuman sudyalari siyosiy partiyalar va harakatlarning aʼzosi boʻlishlari va boshqa haq toʻlanadigan lavozimni egallashlari mumkin emas.
+Sudyalar siyosiy partiyalarning aʼzosi boʻlishi, siyosiy harakatlarda ishtirok etishi, shuningdek ilmiy va pedagogik faoliyatdan tashqari haq toʻlanadigan boshqa biron-bir faoliyat turlari bilan shugʻullanishi mumkin emas.
 
 Sudya vakolat muddati tugagunga qadar sudyalik vazifasidan qonunda koʻrsatilgan asoslar boʻlgandagina ozod etilishi mumkin.
+
+> (112-modda Oʻzbekiston Respublikasining 2003-yil 24-apreldagi 470-II-son Qonuni tahririda — Oliy Majlis Axborotnomasi, 2003-y., 3-4-son, 27-modda)

@@ -4,46 +4,56 @@ Bob: XIX bob. Oʻzbekiston Respublikasining Prezidenti
 
 Oʻzbekiston Respublikasining Prezidenti:
 
-1) fuqarolarning huquqlari va erkinliklariga, Konstitutsiya va qonunlarga rioya etilishining kafilidir;
+1) fuqarolarning huquqlari va erkinliklariga, Oʻzbekiston Respublikasining Konstitutsiyasi va qonunlariga rioya etilishining kafilidir;
 
 2) Oʻzbekiston Respublikasining suvereniteti, xavfsizligi va hududiy yaxlitligini muhofaza etish, milliy-davlat tuzilishi masalalariga doir qarorlarni amalga oshirish yuzasidan zarur chora-tadbirlar koʻradi;
 
 3) mamlakat ichkarisida va xalqaro munosabatlarda Oʻzbekiston Respublikasi nomidan ish koʻradi;
 
-4) muzokaralar olib boradi va Oʻzbekiston Respublikasining shartnoma va bitimlarini imzolaydi, respublika tomonidan tuzilgan shartnomalarga, bitimlarga va uning majburiyatlariga rioya etilishini taʼminlaydi;
+4) muzokaralar olib boradi hamda Oʻzbekiston Respublikasining shartnoma va bitimlarini imzolaydi, respublika tomonidan tuzilgan shartnomalarga, bitimlarga va uning qabul qilingan majburiyatlariga rioya etilishini taʼminlaydi;
 
-5) oʻz huzurida akkreditatsiyadan oʻtgan diplomatik va boshqa vakillarning ishonch va chaqiruv yorliqlarini qabul qiladi;
+5) oʻz huzurida akkreditatsiyadan oʻtgan diplomatik hamda boshqa vakillarning ishonch va chaqiruv yorliqlarini qabul qiladi;
 
-6) Oʻzbekiston Respublikasining chet davlatlardagi diplomatik va boshqa vakillarini tayinlaydi hamda lavozimlaridan ozod qiladi;
+6) Oʻzbekiston Respublikasining chet davlatlardagi diplomatik va boshqa vakillarini tayinlash uchun nomzodlarni Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdim etadi;
 
-7) respublika Oliy Majlisiga har yili ichki va xalqaro ahvol xususida maʼlumotnoma taqdim etadi;
+7) Oʻzbekiston Respublikasi Oliy Majlisiga har yili mamlakat ijtimoiy-iqtisodiy hayotining, ichki va tashqi siyosatining eng muhim masalalar yuzasidan maʼruzalar taqdim etadi;
 
-8) ijro etuvchi hokimiyat devonini tuzadi va unga rahbarlik qiladi; respublika oliy hokimiyati va boshqaruv organlarining bahamjihat ishlashini taʼminlaydi; Oʻzbekiston Respublikasi vazirliklarini, davlat qoʻmitalarini hamda davlat boshqaruvining boshqa organlarini tuzadi va tugatadi, shu masalalarga doir farmonlarni Oliy Majlis tasdigʻiga kiritadi;
+8) ijro etuvchi hokimiyat devonini tuzadi va unga rahbarlik qiladi; respublika oliy hokimiyat va boshqaruv organlarining bahamjihat ishlashini taʼminlaydi; vazirliklar, davlat qoʻmitalari hamda davlat boshqaruvining boshqa organlarini tuzadi va tugatadi, shu masalalarga doir farmonlarni keyinchalik Oʻzbekiston Respublikasi Oliy Majlisining palatalari tasdigʻiga kiritadi;
 
-9) Bosh vazir, uning birinchi oʻrinbosari, oʻrinbosarlarini, Vazirlar Mahkamasi aʼzolarini, Oʻzbekiston Respublikasi Bosh prokurori va uning oʻrinbosarlarini tayinlaydi va ularni lavozimidan ozod qiladi, keyinchalik bu masalalarni Oliy Majlisning tasdigʻiga kiritadi;
+9) Senat Raisi lavozimiga saylash uchun nomzodni Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdim etadi;
 
-10) Oliy Majlisga Konstitutsiyaviy sud raisi va aʼzolari, Oliy sud raisi va aʼzolari, Oliy xoʻjalik sudi raisi va aʼzolari, Oʻzbekiston Respublikasi Markaziy banki Boshqaruvining raisi, Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasining raisi lavozimlariga nomzodlarni taqdim etadi;
+10) Oʻzbekiston Respublikasi Oliy Majlisining palatalari koʻrib chiqishi va tasdiqlashi uchun Oʻzbekiston Respublikasi Bosh vaziri nomzodini taqdim etadi va lavozimidan ozod qiladi;
 
-11) viloyat, tuman, shahar va xoʻjalik sudlarining sudyalarini tayinlaydi va lavozimlaridan ozod etadi;
+11) Oʻzbekiston Respublikasi Bosh vazirining taqdimiga binoan Oʻzbekiston Respublikasi Vazirlar Mahkamasi aʼzolarini tasdiqlaydi va lavozimlaridan ozod qiladi;
 
-12) viloyatlar hokimlarini va Toshkent shahar hokimini tayinlaydi va lavozimidan ozod qiladi, bu masalalarni tegishli xalq deputatlari Kengashining tasdigʻiga qoʻyadi; Konstitutsiyani, qonunlarni buzgan yoki oʻz shaʼni va qadr-qimmatiga dogʻ tushiradigan xatti-harakat sodir etgan tuman va shahar hokimlarini Prezident oʻz qarori bilan lavozimidan ozod etishga haqli;
+12) Oʻzbekiston Respublikasi Bosh prokurori va uning oʻrinbosarlarini tayinlaydi va ularni lavozimidan ozod qiladi, keyinchalik bu masalalarni Oʻzbekiston Respublikasi Oliy Majlisining Senati tasdigʻiga kiritadi;
 
-13) respublika boshqaruv organlarining, shuningdek hokimlarning qabul qilgan hujjatlarini toʻxtatadi va bekor qiladi;
+13) Oʻzbekiston Respublikasi Oliy Majlisining Senatiga Konstitutsiyaviy sud raisi va sudyalari, Oliy sud raisi va sudyalari, Oliy xoʻjalik sudi raisi va sudyalari, Oʻzbekiston Respublikasi Markaziy banki Boshqaruvining raisi, Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasining raisi lavozimlariga nomzodlarni taqdim etadi;
 
-14) Oʻzbekiston Respublikasining qonunlarini imzolaydi; qonunga oʻz eʼtirozlarini ilova etib, uni takroran muhokama qilish va ovozga qoʻyish uchun Oliy Majlisga qaytarishga haqli. Agar Oliy Majlis ilgari oʻzi qabul qilgan qarorni uchdan ikki qismdan iborat koʻpchilik ovoz bilan tasdiqlasa, Prezident qonunni imzolaydi;
+14) viloyat, tumanlararo, tuman, shahar, harbiy va xoʻjalik sudlarining sudyalarini tayinlaydi va lavozimlaridan ozod etadi;
 
-15) favqulodda vaziyatlar (real tashqi xavf, ommaviy tartibsizliklar, yirik halokat, tabiiy ofat, epidemiyalar) yuz bergan taqdirda fuqarolarning xavfsizligini taʼminlashni koʻzlab, Oʻzbekiston Respublikasining butun hududida yoki uning ayrim joylarida favqulodda holat joriy etadi, qabul qilgan qarorini uch kun mobaynida Oʻzbekiston Respublikasi Oliy Majlisining tasdigʻiga kiritadi. Favqulodda holat joriy etish shartlari va tartibi qonun bilan belgilanadi;
+15) viloyatlar hokimlarini hamda Toshkent shahar hokimini tayinlaydi va lavozimidan ozod etadi, keyinchalik bu masalalarni tegishli xalq deputatlari Kengashlarining tasdigʻiga kiritadi. Konstitutsiyani, qonunlarni buzgan yoki oʻz shaʼni va qadr-qimmatiga dogʻ tushiradigan xatti-harakat sodir etgan tuman va shahar hokimlarini Prezident oʻz qarori bilan lavozimidan ozod etishga haqli;
 
-16) respublika Qurolli Kuchlarining Oliy Bosh qoʻmondoni hisoblanadi, Qurolli Kuchlarning oliy qoʻmondonlarini tayinlaydi va vazifasidan ozod qiladi; oliy harbiy unvonlarni beradi;
+16) respublika davlat boshqaruv organlarining, shuningdek hokimlarning qabul qilgan hujjatlarini toʻxtatadi, bekor qiladi;
 
-17) Oʻzbekiston Respublikasiga hujum qilinganda yoki tajovuzdan bir-birini mudofaa qilish yuzasidan tuzilgan shartnoma majburiyatlarini bajarish zaruriyati tugʻilganda urush holati eʼlon qiladi, qabul qilgan qarorini uch kun mobaynida Oʻzbekiston Respublikasi Oliy Majlisining tasdigʻiga kiritadi;
+17) Oʻzbekiston Respublikasining qonunlarini imzolaydi va eʼlon qiladi; qonunga oʻz eʼtirozlarini ilova etib, uni takroran muhokama qilish va ovozga qoʻyish uchun Oʻzbekiston Respublikasi Oliy Majlisiga qaytarishga haqli;
 
-18) Oʻzbekiston Respublikasining ordenlari, medallari va yorligʻi bilan mukofotlaydi, Oʻzbekiston Respublikasining malakaviy va faxriy unvonlarini beradi;
+18) Oʻzbekiston Respublikasiga hujum qilinganda yoki tajovuzdan bir-birini mudofaa qilish yuzasidan tuzilgan shartnoma majburiyatlarini bajarish zaruriyati tugʻilganda urush holati eʼlon qiladi va qabul qilgan qarorini uch kun ichida Oʻzbekiston Respublikasi Oliy Majlisi palatalarining tasdigʻiga kiritadi;
 
-19) Oʻzbekiston Respublikasining fuqaroligiga va siyosiy boshpana berishga oid masalalarni hal etadi;
+19) favqulodda vaziyatlar (real tashqi xavf, ommaviy tartibsizliklar, yirik halokat, tabiiy ofat, epidemiyalar) yuz bergan taqdirda fuqarolarning xavfsizligini taʼminlashni koʻzlab, Oʻzbekiston Respublikasining butun hududida yoki uning ayrim joylarida favqulodda holat joriy etadi va qabul qilgan qarorini uch kun ichida Oʻzbekiston Respublikasi Oliy Majlisining palatalari tasdigʻiga kiritadi. Favqulodda holat joriy etish shartlari va tartibi qonun bilan belgilanadi;
 
-20) amnistiya toʻgʻrisidagi hujjatlarni qabul qiladi va Oʻzbekiston Respublikasining sudlari tomonidan hukm qilingan fuqarolarni afv etadi;
+20) Oʻzbekiston Respublikasi Qurolli Kuchlarining Oliy Bosh qoʻmondoni hisoblanadi, Qurolli Kuchlarning oliy qoʻmondonlarini tayinlaydi va vazifasidan ozod qiladi, oliy harbiy unvonlar beradi;
 
-21) milliy xavfsizlik va davlat nazorati xizmatlarini tuzadi, ularning rahbarlarini tayinlaydi va lavozimidan ozod etadi hamda oʻz vakolatiga kiradigan boshqa masalalarni hal qiladi.
+21) Oʻzbekiston Respublikasining ordenlari, medallari va yorligʻi bilan mukofotlaydi, Oʻzbekiston Respublikasining malakaviy va faxriy unvonlarini beradi;
+
+22) Oʻzbekiston Respublikasining fuqaroligiga va siyosiy boshpana berishga oid masalalarni hal etadi;
+
+23) amnistiya toʻgʻrisidagi hujjatlarni qabul qilish haqida Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdimnoma kiritadi va Oʻzbekiston Respublikasining sudlari tomonidan hukm qilingan shaxslarni afv etadi;
+
+24) Oʻzbekiston Respublikasi Milliy xavfsizlik xizmatini tuzadi. Milliy xavfsizlik xizmati raisini tayinlaydi va lavozimidan ozod etadi, keyinchalik shu masalalarga doir farmonlarni Oʻzbekiston Respublikasi Oliy Majlisining Senati tasdigʻiga kiritadi;
+
+25) ushbu Konstitutsiya va Oʻzbekiston Respublikasining qonunlarida nazarda tutilgan boshqa vakolatlarni amalga oshiradi.
 
 Prezident oʻz vakolatlarini bajarishni davlat idoralariga yoki mansabdor shaxslarga topshirishga haqli emas.
+
+> (93-modda Oʻzbekiston Respublikasining 2003-yil 24-apreldagi 470-II-son Qonuni tahririda — Oliy Majlis Axborotnomasi, 2003-y., 3-4-son, 27-modda)

@@ -2,8 +2,10 @@
 Boʻlim: BEShINChI BOʻLIM. DAVLAT HOKIMIYATINING TAShKIL ETILIShI
 Bob: XXII bob. Oʻzbekiston Respublikasining sud hokimiyati
 
-Oʻzbekiston Respublikasi Oliy sudi — fuqarolik, jinoiy va maʼmuriy sudlov ishlarini yurgizish borasida sud hokimiyatining oliy organi hisoblanadi.
+Oʻzbekiston Respublikasi Oliy sudi fuqarolik, jinoiy va maʼmuriy sud ishlarini yuritish sohasida sud hokimiyatining oliy organi hisoblanadi.
 
-U tomonidan qabul qilingan hujjatlar qatʼiy va Respublikaning barcha hududida bajarilishi majburiy.
+U tomonidan qabul qilingan hujjatlar qatʼiy va Oʻzbekiston Respublikasining barcha hududida bajarilishi majburiydir.
 
-Oʻzbekiston Respublikasi Oliy sudi — Qoraqalpogʻiston Respublikasi Oliy sudi, viloyatlar, shahar va tuman sudlarining sudlov faoliyati ustidan nazorat olib borish huquqiga ega.
+Oʻzbekiston Respublikasi Oliy sudi Qoraqalpogʻiston Respublikasi oliy sudlari, viloyatlar, shaharlar, tumanlararo, tuman sudlari va harbiy sudlarning sudlov faoliyati ustidan nazorat olib borish huquqiga ega.
+
+> (110-modda Oʻzbekiston Respublikasining 2003-yil 24-apreldagi 470-II-son Qonuni tahririda — Oliy Majlis Axborotnomasi, 2003-y., 3-4-son, 27-modda)

@@ -2,4 +2,32 @@
 Boʻlim: BEShINChI BOʻLIM. DAVLAT HOKIMIYATINING TAShKIL ETILIShI
 Bob: XVIII bob. Oʻzbekiston Respublikasi Oliy Majlisi
 
-Oʻzbekiston Respublikasi Oliy Majlisi va uning organlari yigʻilishida Oʻzbekiston Respublikasining Prezidenti, Bosh vazir va Vazirlar Mahkamasining aʼzolari, Respublika Konstitutsiyaviy sudi, Oliy sudi, Oliy xoʻjalik sudining raislari, Bosh prokurori, Markaziy banki Boshqaruvining raisi ishtirok etishlari mumkin.
+Oʻzbekiston Respublikasi Oliy Majlisining Senati mutlaq vakolatlariga:
+
+1) Oʻzbekiston Respublikasi Oliy Majlisining Senati Raisini va uning oʻrinbosarlarini, qoʻmitalarning raislari va ularning oʻrinbosarlarini saylash;
+
+2) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Konstitutsiyaviy sudini saylash;
+
+3) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Oliy sudini saylash;
+
+4) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Oliy xoʻjalik sudini saylash;
+
+5) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasining raisini tayinlash hamda uni lavozimidan ozod etish;
+
+6) Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasi Bosh prokurori va uning oʻrinbosarlarini tayinlash hamda ularni lavozimidan ozod etish toʻgʻrisidagi farmonlarini tasdiqlash;
+
+7) Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasi Milliy xavfsizlik xizmati raisini tayinlash va uni lavozimidan ozod etish toʻgʻrisidagi farmonlarini tasdiqlash;
+
+8) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasining chet davlatlardagi diplomatik va boshqa vakillarini tayinlash hamda ularni lavozimidan ozod etish;
+
+9) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Markaziy banki Boshqaruvining raisini tayinlash va uni lavozimidan ozod etish;
+
+10) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan amnistiya toʻgʻrisidagi hujjatlarni qabul qilish;
+
+11) Oʻzbekiston Respublikasi Bosh prokurorining taqdimiga binoan Oʻzbekiston Respublikasi Oliy Majlisining Senati aʼzosini daxlsizlik huquqidan mahrum etish toʻgʻrisidagi masalalarni hal etish;
+
+12) Oʻzbekiston Respublikasi Bosh prokurorining, Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasi raisining, Oʻzbekiston Respublikasi Markaziy banki Boshqaruvi raisining hisobotlarini eshitish;
+
+13) oʻz faoliyatini tashkil etish va palataning ichki tartib qoidalari bilan bogʻliq masalalar yuzasidan qarorlar qabul qilish;
+
+14) siyosiy, ijtimoiy-iqtisodiy hayot sohasidagi u yoki bu masalalar yuzasidan, shuningdek davlat ichki va tashqi siyosati masalalari yuzasidan qarorlar qabul qilish kiradi.

@@ -4,10 +4,12 @@ Bob: XXI bob. Mahalliy davlat hokimiyati asoslari
 
 Vakillik va ijroiya hokimiyatini tegishliligiga qarab viloyat, tuman va shahar hokimlari boshqaradi.
 
-Viloyat hokimlari va Toshkent shahri hokimi Prezident tomonidan tayinlanadi va lavozimidan ozod qilinadi hamda tegishli xalq deputatlari Kengashi tomonidan tasdiqlanadi.
+Viloyat hokimlari va Toshkent shahri hokimi Oʻzbekiston Respublikasi Prezidenti tomonidan tayinlanadi va lavozimidan ozod qilinadi hamda tegishli xalq deputatlari Kengashi tomonidan tasdiqlanadi.
 
 Tuman va shaharlarning hokimlari tegishli viloyat hokimi tomonidan tayinlanadi va lavozimidan ozod qilinadi hamda tegishli xalq deputatlari Kengashi tomonidan tasdiqlanadi.
 
 Shaharlardagi tumanlarning hokimlari tegishli shahar hokimi tomonidan tayinlanadi va lavozimidan ozod qilinadi hamda xalq deputatlari shahar Kengashi tomonidan tasdiqlanadi.
 
-Tumanlarga boʻysungan shaharlarning hokimlarini tuman hokimi tayinlaydi va vazifasidan ozod qiladi hamda xalq deputatlari tuman Kengashi tomonidan tasdiqlanadi.
+Tumanlarga boʻysunadigan shaharlarning hokimlari tuman hokimi tomonidan tayinlanadi va lavozimidan ozod qilinadi hamda xalq deputatlari tuman Kengashi tomonidan tasdiqlanadi.
+
+> (102-modda Oʻzbekiston Respublikasining 2003-yil 24-apreldagi 470-II-son Qonuni tahririda — Oliy Majlis Axborotnomasi, 2003-y., 3-4-son, 27-modda)
