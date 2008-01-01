@@ -32,7 +32,9 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 14) viloyat, tumanlararo, tuman, shahar, harbiy va xoʻjalik sudlarining sudyalarini tayinlaydi va lavozimlaridan ozod etadi;
 
-15) viloyatlar hokimlarini hamda Toshkent shahar hokimini tayinlaydi va lavozimidan ozod etadi, keyinchalik bu masalalarni tegishli xalq deputatlari Kengashlarining tasdigʻiga kiritadi. Konstitutsiyani, qonunlarni buzgan yoki oʻz shaʼni va qadr-qimmatiga dogʻ tushiradigan xatti-harakat sodir etgan tuman va shahar hokimlarini Prezident oʻz qarori bilan lavozimidan ozod etishga haqli;
+15) viloyatlar hokimlarini hamda Toshkent shahar hokimini qonunga muvofiq tayinlaydi hamda lavozimidan ozod etadi. Konstitutsiyani, qonunlarni buzgan yoki oʻz shaʼni va qadr-qimmatiga dogʻ tushiradigan xatti-harakat sodir etgan tuman va shahar hokimlarini Prezident oʻz qarori bilan lavozimidan ozod etishga haqli;
+
+> (93-moddaning 15-bandi Oʻzbekiston Respublikasining 2007-yil 11-apreldagi OʻRQ–89-son Qonuni tahririda — Oʻzbekiston Respublikasi qonun hujjatlari toʻplami, 2007-y., 15-son, 152-modda)
 
 16) respublika davlat boshqaruv organlarining, shuningdek hokimlarning qabul qilgan hujjatlarini toʻxtatadi, bekor qiladi;
 

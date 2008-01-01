@@ -2,6 +2,6 @@
 Boʻlim: BEShINChI BOʻLIM. DAVLAT HOKIMIYATINING TAShKIL ETILIShI
 Bob: XIX bob. Oʻzbekiston Respublikasining Prezidenti
 
-Oʻzbekiston Respublikasining Prezidenti Oʻzbekiston Respublikasida davlat va ijro etuvchi hokimiyat boshligʻidir.
+Oʻzbekiston Respublikasining Prezidenti davlat boshligʻidir va davlat hokimiyati organlarining kelishilgan holda faoliyat yuritishini hamda hamkorligini taʼminlaydi.
 
-> (89-modda Oʻzbekiston Respublikasining 2003-yil 24-apreldagi 470-II-son Qonuni tahririda — Oliy Majlis Axborotnomasi, 2003-y.,3-4-son, 27-modda)
+> (89-modda Oʻzbekiston Respublikasining 2007-yil 11-apreldagi OʻRQ-89-son Qonuni tahririda — OʻR QHT, 2007-y., 15-son, 152-modda)
