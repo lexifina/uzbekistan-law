@@ -2,7 +2,9 @@
 Boʻlim: BEShINChI BOʻLIM. DAVLAT HOKIMIYATINING TAShKIL ETILIShI
 Bob: XVIII bob. Oʻzbekiston Respublikasi Oliy Majlisi
 
-Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi hududiy saylov okruglari boʻyicha koʻp partiyaviylik asosida saylanadigan bir yuz yigirma deputatdan iborat.
+Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi qonunga muvofiq saylanadigan bir yuz ellik deputatdan iborat.
+
+> (77-moddaning birinchi qismi Oʻzbekiston Respublikasining 2008-yil 25-dekabrdagi OʻRQ-194-sonli Qonuni tahririda — OʻR QHT, 2008-y., 52-son, 510-modda)
 
 Oʻzbekiston Respublikasi Oliy Majlisining Senati hududiy vakillik palatasi boʻlib, Senat aʼzolaridan (senatorlardan) iborat.
 
