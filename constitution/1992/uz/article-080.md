@@ -14,7 +14,9 @@ Oʻzbekiston Respublikasi Oliy Majlisining Senati mutlaq vakolatlariga:
 
 5) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasining raisini tayinlash hamda uni lavozimidan ozod etish;
 
-6) Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasi Bosh prokurori va uning oʻrinbosarlarini tayinlash hamda ularni lavozimidan ozod etish toʻgʻrisidagi farmonlarini tasdiqlash;
+6) Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasi Bosh prokurori va Hisob palatasi raisini tayinlash hamda ularni lavozimidan ozod etish toʻgʻrisidagi farmonlarini tasdiqlash;
+
+> (80-moddaning 6-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
 
 7) Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasi Milliy xavfsizlik xizmati raisini tayinlash va uni lavozimidan ozod etish toʻgʻrisidagi farmonlarini tasdiqlash;
 

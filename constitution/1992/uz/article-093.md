@@ -18,7 +18,9 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 7) Oʻzbekiston Respublikasi Oliy Majlisiga har yili mamlakat ijtimoiy-iqtisodiy hayotining, ichki va tashqi siyosatining eng muhim masalalar yuzasidan maʼruzalar taqdim etadi;
 
-8) ijro etuvchi hokimiyat devonini tuzadi va unga rahbarlik qiladi; respublika oliy hokimiyat va boshqaruv organlarining bahamjihat ishlashini taʼminlaydi; vazirliklar, davlat qoʻmitalari hamda davlat boshqaruvining boshqa organlarini tuzadi va tugatadi, shu masalalarga doir farmonlarni keyinchalik Oʻzbekiston Respublikasi Oliy Majlisining palatalari tasdigʻiga kiritadi;
+8) respublika oliy hokimiyat va boshqaruv organlarining bahamjihat ishlashini taʼminlaydi; vazirliklar, davlat qoʻmitalari hamda davlat boshqaruvining boshqa organlarini tuzadi va tugatadi, shu masalalarga doir farmonlarni keyinchalik Oʻzbekiston Respublikasi Oliy Majlisining palatalari tasdigʻiga kiritadi;
+
+> (93-modda birinchi qismining 8-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
 
 9) Senat Raisi lavozimiga saylash uchun nomzodni Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdim etadi;
 
@@ -26,17 +28,21 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 11) Oʻzbekiston Respublikasi Bosh vazirining taqdimiga binoan Oʻzbekiston Respublikasi Vazirlar Mahkamasi aʼzolarini tasdiqlaydi va lavozimlaridan ozod qiladi;
 
-12) Oʻzbekiston Respublikasi Bosh prokurori va uning oʻrinbosarlarini tayinlaydi va ularni lavozimidan ozod qiladi, keyinchalik bu masalalarni Oʻzbekiston Respublikasi Oliy Majlisining Senati tasdigʻiga kiritadi;
+12) Oʻzbekiston Respublikasi Bosh prokurori va Hisob palatasi raisini tayinlaydi va ularni lavozimidan ozod qiladi, keyinchalik bu masalalarni Oʻzbekiston Respublikasi Oliy Majlisining Senati tasdigʻiga kiritadi;
+
+> (93-modda birinchi qismining 12-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
 
 13) Oʻzbekiston Respublikasi Oliy Majlisining Senatiga Konstitutsiyaviy sud raisi va sudyalari, Oliy sud raisi va sudyalari, Oliy xoʻjalik sudi raisi va sudyalari, Oʻzbekiston Respublikasi Markaziy banki Boshqaruvining raisi, Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasining raisi lavozimlariga nomzodlarni taqdim etadi;
 
 14) viloyat, tumanlararo, tuman, shahar, harbiy va xoʻjalik sudlarining sudyalarini tayinlaydi va lavozimlaridan ozod etadi;
 
-15) viloyatlar hokimlarini hamda Toshkent shahar hokimini qonunga muvofiq tayinlaydi hamda lavozimidan ozod etadi. Konstitutsiyani, qonunlarni buzgan yoki oʻz shaʼni va qadr-qimmatiga dogʻ tushiradigan xatti-harakat sodir etgan tuman va shahar hokimlarini Prezident oʻz qarori bilan lavozimidan ozod etishga haqli;
+15) Oʻzbekiston Respublikasi Bosh vazirining taqdimiga binoan viloyatlar hokimlarini hamda Toshkent shahar hokimini qonunga muvofiq tayinlaydi hamda lavozimidan ozod etadi. Konstitutsiyani, qonunlarni buzgan yoki oʻz shaʼni va qadr-qimmatiga dogʻ tushiradigan xatti-harakat sodir etgan tuman va shahar hokimlarini Prezident oʻz qarori bilan lavozimidan ozod etishga haqli;
 
-> (93-moddaning 15-bandi Oʻzbekiston Respublikasining 2007-yil 11-apreldagi OʻRQ–89-son Qonuni tahririda — Oʻzbekiston Respublikasi qonun hujjatlari toʻplami, 2007-y., 15-son, 152-modda)
+> (93-modda birinchi qismining 15-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
 
-16) respublika davlat boshqaruv organlarining, shuningdek hokimlarning qabul qilgan hujjatlarini toʻxtatadi, bekor qiladi;
+16) respublika davlat boshqaruv organlarining, shuningdek hokimlarning qabul qilgan hujjatlarini toʻxtatadi, bekor qiladi, Oʻzbekiston Respublikasi Vazirlar Mahkamasi majlislarida raislik qilishga haqli;
+
+> (93-modda birinchi qismining 16-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
 
 17) Oʻzbekiston Respublikasining qonunlarini imzolaydi va eʼlon qiladi; qonunga oʻz eʼtirozlarini ilova etib, uni takroran muhokama qilish va ovozga qoʻyish uchun Oʻzbekiston Respublikasi Oliy Majlisiga qaytarishga haqli;
 

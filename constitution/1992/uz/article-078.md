@@ -32,7 +32,9 @@ Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birgal
 
 14) Oʻzbekiston Respublikasi Markaziy saylov komissiyasini tuzish;
 
-15) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Bosh vaziri nomzodini koʻrib chiqish va tasdiqlash;
+15) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Bosh vaziri nomzodini koʻrib chiqish va tasdiqlash, shuningdek mamlakat ijtimoiy-iqtisodiy rivojlanishining dolzarb masalalari yuzasidan Bosh vazirning hisobotlarini eshitish va muhokama qilish;
+
+> (78-modda birinchi qismining 15-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
 
 16) Oʻzbekiston Respublikasi Oliy Majlisining Inson huquqlari boʻyicha vakili va uning oʻrinbosarini saylash;
 
