@@ -4,21 +4,41 @@ Bob: XX bob. Vazirlar Mahkamasi
 
 Oʻzbekiston Respublikasi Vazirlar Mahkamasi ijro etuvchi hokimiyatni amalga oshiradi. Oʻzbekiston Respublikasi Vazirlar Mahkamasi Oʻzbekiston Respublikasi Bosh vaziri, uning oʻrinbosarlari, vazirlar, davlat qoʻmitalarining raislaridan iborat. Qoraqalpogʻiston Respublikasi hukumatining boshligʻi Vazirlar Mahkamasi tarkibiga oʻz lavozimi boʻyicha kiradi.
 
-Vazirlar Mahkamasi iqtisodiyotning, ijtimoiy va maʼnaviy sohaning samarali faoliyatiga rahbarlikni, Oʻzbekiston Respublikasi qonunlari, Oliy Majlis qarorlari, Oʻzbekiston Respublikasi Prezidentining farmonlari, qarorlari va farmoyishlari ijrosini taʼminlaydi.
+Vazirlar Mahkamasi:
 
-Vazirlar Mahkamasi amaldagi qonun hujjatlariga muvofiq Oʻzbekiston Respublikasining butun hududidagi barcha organlar, korxonalar, muassasalar, tashkilotlar, mansabdor shaxslar va fuqarolar tomonidan bajarilishi majburiy boʻlgan qarorlar va farmoyishlar chiqaradi.
+1) samarali iqtisodiy, ijtimoiy, moliyaviy, pul-kredit siyosati yuritilishi, fan, madaniyat, taʼlim, sogʻliqni saqlashni hamda iqtisodiyotning va ijtimoiy sohaning boshqa tarmoqlarini rivojlantirish boʻyicha dasturlar ishlab chiqilishi va amalga oshirilishi uchun javobgar boʻladi;
 
-Oʻzbekiston Respublikasi Bosh vaziri Vazirlar Mahkamasi faoliyatini tashkil etadi va unga rahbarlik qiladi, uning samarali ishlashi uchun shaxsan javobgar boʻladi, Vazirlar Mahkamasining majlislariga raislik qiladi, uning qarorlarini imzolaydi, Oʻzbekiston Respublikasi Prezidentining topshirigʻiga binoan xalqaro munosabatlarda Oʻzbekiston Respublikasi Vazirlar Mahkamasi nomidan ish koʻradi, Oʻzbekiston Respublikasi qonunlarida, Oʻzbekiston Respublikasi Prezidentining farmonlari, qarorlari va farmoyishlarida nazarda tutilgan boshqa vazifalarni bajaradi.
+2) fuqarolarning iqtisodiy, ijtimoiy va boshqa huquqlari hamda qonuniy manfaatlarini himoya qilish boʻyicha chora-tadbirlarni amalga oshiradi;
 
-Vazirlar Mahkamasi oʻz faoliyatida Oʻzbekiston Respublikasi Prezidenti va Oʻzbekiston Respublikasi Oliy Majlisi oldida javobgardir.
+3) davlat va xoʻjalik boshqaruvi organlari ishini muvofiqlashtiradi va yoʻnaltiradi, ularning faoliyati ustidan qonunda belgilangan tartibda nazoratni taʼminlaydi;
 
-Vazirlar Mahkamasi yangi saylangan Oliy Majlis oldida oʻz vakolatlarini zimmasidan soqit qiladi.
+4) Oʻzbekiston Respublikasi qonunlari, Oliy Majlis qarorlari, Oʻzbekiston Respublikasi Prezidentining farmonlari, qarorlari va farmoyishlari ijrosini taʼminlaydi;
 
-Vazirlar Mahkamasining faoliyatini tashkil etish tartibi va vakolat doirasi qonun bilan belgilanadi.
+5) Oʻzbekiston Respublikasi Oliy Majlisiga har yili mamlakat ijtimoiy-iqtisodiy hayotining eng muhim masalalari yuzasidan maʼruzalar taqdim etadi;
+
+6) ushbu Konstitutsiya va Oʻzbekiston Respublikasi qonunlarida nazarda tutilgan boshqa vakolatlarni amalga oshiradi.
+
+Vazirlar Mahkamasi konstitutsiyaviy normalar doirasida va amaldagi qonun hujjatlariga muvofiq Oʻzbekiston Respublikasining butun hududidagi barcha organlar, korxonalar, muassasalar, tashkilotlar, mansabdor shaxslar va fuqarolar tomonidan bajarilishi majburiy boʻlgan qarorlar va farmoyishlar chiqaradi.
+
+Vazirlar Mahkamasi oʻz faoliyatida Oʻzbekiston Respublikasi Oliy Majlisi va Oʻzbekiston Respublikasi Prezidenti oldida javobgardir.
+
+Amaldagi Vazirlar Mahkamasi yangi saylangan Oʻzbekiston Respublikasi Oliy Majlisi oldida oʻz vakolatlarini zimmasidan soqit qiladi, biroq Vazirlar Mahkamasining yangi tarkibi shakllantirilguniga qadar mamlakat Prezidentining qaroriga muvofiq oʻz faoliyatini davom ettirib turadi.
+
+Oʻzbekiston Respublikasi Bosh vaziri:
+
+1) Vazirlar Mahkamasi faoliyatini tashkil etadi va unga rahbarlik qiladi, uning samarali ishlashi uchun shaxsan javobgar boʻladi;
+
+2) Vazirlar Mahkamasining majlislarida raislik qiladi, uning qarorlarini imzolaydi;
+
+3) xalqaro munosabatlarda Oʻzbekiston Respublikasi Vazirlar Mahkamasi nomidan ish koʻradi;
+
+4) Oʻzbekiston Respublikasi qonunlarida nazarda tutilgan boshqa vazifalarni bajaradi.
 
 Oʻzbekiston Respublikasi Bosh vaziri nomzodi Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasiga saylovda eng koʻp deputatlik oʻrinlarini olgan siyosiy partiya yoki teng miqdordagi eng koʻp deputatlik oʻrinlarini qoʻlga kiritgan bir necha siyosiy partiya tomonidan taklif etiladi.
 
 Oʻzbekiston Respublikasi Prezidenti taqdim etilgan Bosh vazir lavozimiga nomzodni koʻrib chiqqanidan keyin oʻn kun muddat ichida uni Oʻzbekiston Respublikasi Oliy Majlisi palatalarining koʻrib chiqishi va tasdiqlashi uchun taklif etadi.
+
+Bosh vazir lavozimiga nomzod Oʻzbekiston Respublikasi Oliy Majlisida uning nomzodi koʻrib chiqilayotganda va tasdiqlanayotganda Vazirlar Mahkamasining yaqin muddatga va uzoq istiqbolga moʻljallangan harakat dasturini taqdim etadi.
 
 Bosh vazir nomzodi uning uchun tegishincha Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputatlari va Senati aʼzolari umumiy sonining yarmidan koʻpi tomonidan ovoz berilgan taqdirda tasdiqlangan hisoblanadi.
 
@@ -32,4 +52,6 @@ Yangi Bosh vazir nomzodi Oʻzbekiston Respublikasi Prezidenti tomonidan Oʻzbeki
 
 Oliy Majlis tomonidan Bosh vazir lavozimiga nomzod ikki marta rad etilgan taqdirda Oʻzbekiston Respublikasi Prezidenti Bosh vazir vazifasini bajaruvchini tayinlaydi va Oʻzbekiston Respublikasi Oliy Majlisini tarqatib yuboradi.
 
-> (98-modda Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
+Vazirlar Mahkamasining faoliyatini tashkil etish tartibi va vakolat doirasi qonun bilan belgilanadi.
+
+> (98-modda Oʻzbekiston Respublikasining 2014-yil 16-apreldagi OʻRQ-366-sonli Qonuni tahririda — OʻR QHT, 2014-y., 16-son, 176-modda)

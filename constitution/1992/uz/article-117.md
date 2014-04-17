@@ -12,6 +12,16 @@ Sud tomonidan muomalaga layoqatsiz deb topilgan fuqarolar, shuningdek sud hukmi 
 
 Oʻzbekiston Respublikasi fuqarosi bir vaqtning oʻzida ikkidan ortiq davlat hokimiyati vakillik organining deputati boʻlishi mumkin emas.
 
+Oʻzbekiston Respublikasi Prezidenti saylovini, Oʻzbekiston Respublikasi Oliy Majlisiga saylovni, shuningdek Oʻzbekiston Respublikasi referendumini tashkil etish va oʻtkazish uchun Oʻzbekiston Respublikasi Oliy Majlisi tomonidan faoliyatining asosiy prinsiplari mustaqillik, qonuniylik, kollegiallik, oshkoralik va adolatlilikdan iborat boʻlgan Oʻzbekiston Respublikasi Markaziy saylov komissiyasi tuziladi.
+
+Oʻzbekiston Respublikasi Markaziy saylov komissiyasi oʻz faoliyatini doimiy asosda amalga oshiradi va oʻz faoliyatida Oʻzbekiston Respublikasi Konstitutsiyasiga, Oʻzbekiston Respublikasining saylov toʻgʻrisidagi hamda referendum toʻgʻrisidagi qonunlariga va boshqa qonunlarga amal qiladi.
+
+Oʻzbekiston Respublikasi Markaziy saylov komissiyasining aʼzolari Qoraqalpogʻiston Respublikasi Joʻqorgʻi Kengesining, xalq deputatlari viloyatlar va Toshkent shahar Kengashlarining tavsiyasi boʻyicha Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati tomonidan saylanadi.
+
+Oʻzbekiston Respublikasi Markaziy saylov komissiyasining Raisi komissiya aʼzolari orasidan Oʻzbekiston Respublikasi Prezidentining taqdimi boʻyicha komissiya majlisida saylanadi.
+
+> (117-modda Oʻzbekiston Respublikasining 2014-yil 16-apreldagi OʻRQ-366-sonli Qonuniga asosan oltinchi — toʻqqizinchi qismlar bilan toʻldirilgan — OʻR QHT, 2014-y., 16-son, 176-modda)
+
 Saylov oʻtkazish tartibi qonun bilan belgilanadi.
 
 > (117-modda Oʻzbekiston Respublikasining 2003-yil 24-apreldagi 470-II-son Qonuni tahririda — Oliy Majlis Axborotnomasi, 2003-y., 3-4-son, 27-modda)

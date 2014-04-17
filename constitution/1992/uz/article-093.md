@@ -16,15 +16,19 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 6) Oʻzbekiston Respublikasining chet davlatlardagi diplomatik va boshqa vakillarini tayinlash uchun nomzodlarni Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdim etadi;
 
-7) Oʻzbekiston Respublikasi Oliy Majlisiga har yili mamlakat ijtimoiy-iqtisodiy hayotining, ichki va tashqi siyosatining eng muhim masalalar yuzasidan maʼruzalar taqdim etadi;
+7) Oʻzbekiston Respublikasi Oliy Majlisiga mamlakat ichki va tashqi siyosatini amalga oshirishning eng muhim masalalari yuzasidan murojaat qilish huquqiga ega;
 
-8) respublika oliy hokimiyat va boshqaruv organlarining bahamjihat ishlashini taʼminlaydi; vazirliklar, davlat qoʻmitalari hamda davlat boshqaruvining boshqa organlarini tuzadi va tugatadi, shu masalalarga doir farmonlarni keyinchalik Oʻzbekiston Respublikasi Oliy Majlisining palatalari tasdigʻiga kiritadi;
+> (93-modda birinchi qismining 7-bandi Oʻzbekiston Respublikasining 2014-yil 16-apreldagi OʻRQ-366-sonli Qonuni tahririda — OʻR QHT, 2014-y., 16-son, 176-modda)
 
-> (93-modda birinchi qismining 8-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
+8) respublika oliy hokimiyat va boshqaruv organlarining bahamjihat ishlashini taʼminlaydi; vazirliklar, davlat qoʻmitalari hamda davlat boshqaruvining boshqa organlarini Oʻzbekiston Respublikasi Vazirlar Mahkamasining taqdimiga binoan tuzadi va tugatadi, shu masalalarga doir farmonlarni keyinchalik Oʻzbekiston Respublikasi Oliy Majlisining palatalari tasdigʻiga kiritadi;
+
+> (93-modda birinchi qismining 8-bandi Oʻzbekiston Respublikasining 2014-yil 16-apreldagi OʻRQ-366-sonli Qonuni tahririda — OʻR QHT, 2014-y., 16-son, 176-modda)
 
 9) Senat Raisi lavozimiga saylash uchun nomzodni Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdim etadi;
 
-10) Oʻzbekiston Respublikasi Oliy Majlisining palatalari koʻrib chiqishi va tasdiqlashi uchun Oʻzbekiston Respublikasi Bosh vaziri nomzodini taqdim etadi va lavozimidan ozod qiladi;
+10) Oʻzbekiston Respublikasi Oliy Majlisining palatalari koʻrib chiqishi va tasdiqlashi uchun Oʻzbekiston Respublikasi Bosh vaziri nomzodini taqdim etadi hamda uni isteʼfoga chiqqanda, Bosh vazirga nisbatan bildirilgan ishonchsizlik votumi Oʻzbekiston Respublikasi Oliy Majlisining palatalari tomonidan qabul qilinganda yoxud qonunda nazarda tutilgan boshqa hollarda lavozimidan ozod qiladi;
+
+> (93-modda birinchi qismining 10-bandi Oʻzbekiston Respublikasining 2014-yil 16-apreldagi OʻRQ-366-sonli Qonuni tahririda — OʻR QHT, 2014-y., 16-son, 176-modda)
 
 11) Oʻzbekiston Respublikasi Bosh vazirining taqdimiga binoan Oʻzbekiston Respublikasi Vazirlar Mahkamasi aʼzolarini tasdiqlaydi va lavozimlaridan ozod qiladi;
 
@@ -40,9 +44,9 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 > (93-modda birinchi qismining 15-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
 
-16) respublika davlat boshqaruv organlarining, shuningdek hokimlarning qabul qilgan hujjatlarini toʻxtatadi, bekor qiladi, Oʻzbekiston Respublikasi Vazirlar Mahkamasi majlislarida raislik qilishga haqli;
+16) respublika davlat boshqaruvi organlarining va hokimlarning qabul qilgan hujjatlarini ular qonun hujjatlari normalariga nomuvofiq boʻlgan hollarda toʻxtatadi, bekor qiladi; Oʻzbekiston Respublikasi Vazirlar Mahkamasi majlislarida raislik qilishga haqli;
 
-> (93-modda birinchi qismining 16-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
+> (93-modda birinchi qismining 16-bandi Oʻzbekiston Respublikasining 2014-yil 16-apreldagi OʻRQ-366-sonli Qonuni tahririda — OʻR QHT, 2014-y., 16-son, 176-modda)
 
 17) Oʻzbekiston Respublikasining qonunlarini imzolaydi va eʼlon qiladi; qonunga oʻz eʼtirozlarini ilova etib, uni takroran muhokama qilish va ovozga qoʻyish uchun Oʻzbekiston Respublikasi Oliy Majlisiga qaytarishga haqli;
 
@@ -58,7 +62,9 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 23) amnistiya toʻgʻrisidagi hujjatlarni qabul qilish haqida Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdimnoma kiritadi va Oʻzbekiston Respublikasining sudlari tomonidan hukm qilingan shaxslarni afv etadi;
 
-24) Oʻzbekiston Respublikasi Milliy xavfsizlik xizmatini tuzadi. Milliy xavfsizlik xizmati raisini tayinlaydi va lavozimidan ozod etadi, keyinchalik shu masalalarga doir farmonlarni Oʻzbekiston Respublikasi Oliy Majlisining Senati tasdigʻiga kiritadi;
+24) Milliy xavfsizlik xizmati raisini tayinlaydi va lavozimidan ozod etadi, keyinchalik shu masalalarga doir farmonlarni Oʻzbekiston Respublikasi Oliy Majlisining Senati tasdigʻiga kiritadi;
+
+> (93-modda birinchi qismining 24-bandi Oʻzbekiston Respublikasining 2014-yil 16-apreldagi OʻRQ-366-sonli Qonuni tahririda — OʻR QHT, 2014-y., 16-son, 176-modda)
 
 25) ushbu Konstitutsiya va Oʻzbekiston Respublikasining qonunlarida nazarda tutilgan boshqa vakolatlarni amalga oshiradi.
 

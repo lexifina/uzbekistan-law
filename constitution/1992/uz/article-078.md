@@ -46,6 +46,8 @@ Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birgal
 
 20) xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish;
 
-21) ushbu Konstitutsiyada nazarda tutilgan boshqa vakolatlarni amalga oshirish.
+21) parlament nazoratini va ushbu Konstitutsiyada nazarda tutilgan boshqa vakolatlarni amalga oshirish.
+
+> (78-modda birinchi qismining 21-bandi Oʻzbekiston Respublikasining 2014-yil 16-apreldagi OʻRQ-366-sonli Qonuni tahririda — OʻR QHT, 2014-y., 16-son, 176-modda)
 
 Palatalarning birgalikdagi vakolatlariga kiradigan masalalar, qoida tariqasida, avval Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasida, soʻngra Senatida koʻrib chiqiladi.
