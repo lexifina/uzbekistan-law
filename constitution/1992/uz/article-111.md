@@ -2,4 +2,8 @@
 Boʻlim: BEShINChI BOʻLIM. DAVLAT HOKIMIYATINING TAShKIL ETILIShI
 Bob: XXII bob. Oʻzbekiston Respublikasining sud hokimiyati
 
-Mulkchilikning turli shakllariga asoslangan korxonalar, muassasalar, tashkilotlar oʻrtasidagi, shuningdek tadbirkorlar oʻrtasidagi, iqtisodiyot sohasida va uni boshqarish jarayonida vujudga keladigan xoʻjalik nizolarini hal etish Oliy xoʻjalik sudi va xoʻjalik sudlari tomonidan ularning vakolatlari doirasida amalga oshiriladi.
+Oʻzbekiston Respublikasi Sudyalar oliy kengashi sudyalar hamjamiyatining organi boʻlib, u Oʻzbekiston Respublikasida sud hokimiyatining mustaqilligi konstitutsiyaviy prinsipiga rioya etilishini taʼminlashga koʻmaklashadi.
+
+Oʻzbekiston Respublikasi Sudyalar oliy kengashini tashkil etish va uning faoliyati tartibi qonun bilan belgilanadi.
+
+> (111-modda Oʻzbekiston Respublikasining 2017-yil 6-apreldagi OʻRQ-426-sonli Qonuni tahririda — OʻR QHT, 2017-y., 14-son, 213-modda)

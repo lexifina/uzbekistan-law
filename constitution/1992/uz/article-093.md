@@ -36,9 +36,13 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 > (93-modda birinchi qismining 12-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
 
-13) Oʻzbekiston Respublikasi Oliy Majlisining Senatiga Konstitutsiyaviy sud raisi va sudyalari, Oliy sud raisi va sudyalari, Oliy xoʻjalik sudi raisi va sudyalari, Oʻzbekiston Respublikasi Markaziy banki Boshqaruvining raisi, Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasining raisi lavozimlariga nomzodlarni taqdim etadi;
+13) Oʻzbekiston Respublikasi Oliy Majlisining Senatiga Oʻzbekiston Respublikasi Konstitutsiyaviy sudi, Oʻzbekiston Respublikasi Oliy sudi tarkiblariga, shuningdek Oʻzbekiston Respublikasi Sudyalar oliy kengashining raisi, Oʻzbekiston Respublikasi Markaziy banki Boshqaruvining raisi, Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasining raisi lavozimlariga nomzodlarni taqdim etadi;
 
-14) viloyat, tumanlararo, tuman, shahar, harbiy va xoʻjalik sudlarining sudyalarini tayinlaydi va lavozimlaridan ozod etadi;
+> (93-moddaning birinchi qismi 13-bandi Oʻzbekiston Respublikasining 2017-yil 6-apreldagi OʻRQ-426-sonli Qonuni tahririda — OʻR QHT, 2017-y., 14-son, 213-modda)
+
+14) Oʻzbekiston Respublikasi Sudyalar oliy kengashining taqdimiga binoan viloyatlar va Toshkent shahar sudlari raislari va rais oʻrinbosarlarini, Oʻzbekiston Respublikasi Harbiy sudi raisini tayinlaydi va lavozimlaridan ozod etadi; Oʻzbekiston Respublikasi Sudyalar oliy kengashining aʼzolarini qonunga muvofiq tasdiqlaydi;
+
+> (93-moddaning birinchi qismi 14-bandi Oʻzbekiston Respublikasining 2017-yil 6-apreldagi OʻRQ-426-sonli Qonuni tahririda — OʻR QHT, 2017-y., 14-son, 213-modda)
 
 15) Oʻzbekiston Respublikasi Bosh vazirining taqdimiga binoan viloyatlar hokimlarini hamda Toshkent shahar hokimini qonunga muvofiq tayinlaydi hamda lavozimidan ozod etadi. Konstitutsiyani, qonunlarni buzgan yoki oʻz shaʼni va qadr-qimmatiga dogʻ tushiradigan xatti-harakat sodir etgan tuman va shahar hokimlarini Prezident oʻz qarori bilan lavozimidan ozod etishga haqli;
 

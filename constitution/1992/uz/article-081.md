@@ -14,7 +14,9 @@ Oʻzbekiston Respublikasi Oliy Majlisi palatalarining majlislari, agar ular ishi
 
 Konstitutsiyaviy qonunlarni qabul qilishda barcha deputatlar, senatorlar umumiy sonining kamida uchdan ikki qismi ishtirok etishi shart.
 
-Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati majlislarida, shuningdek ularning organlari majlislarida Oʻzbekiston Respublikasi Prezidenti, Bosh vazir, Vazirlar Mahkamasining aʼzolari, respublika Konstitutsiyaviy sudi, Oliy sudi, Oliy xoʻjalik sudi raislari, Bosh prokurori, Markaziy banki Boshqaruvining raisi ishtirok etishlari mumkin. Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va uning organlari majlislarida Senat Raisi, Oʻzbekiston Respublikasi Oliy Majlisining Senati va uning organlari majlislarida Qonunchilik palatasi Spikeri ishtirok etishi mumkin.
+Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati majlislarida, shuningdek ularning organlari majlislarida Oʻzbekiston Respublikasi Prezidenti, Bosh vazir, Vazirlar Mahkamasining aʼzolari, respublika Konstitutsiyaviy sudi, Oliy sudi, Sudyalar oliy kengashi raislari, Bosh prokurori, Markaziy banki Boshqaruvining raisi ishtirok etishlari mumkin. Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va uning organlari majlislarida Senat Raisi, Oʻzbekiston Respublikasi Oliy Majlisining Senati va uning organlari majlislarida Qonunchilik palatasi Spikeri ishtirok etishi mumkin.
+
+> (81-moddaning yettinchi qismi Oʻzbekiston Respublikasining 2017-yil 6-apreldagi OʻRQ-426-sonli Qonuni tahririda — OʻR QHT, 2017-y., 14-son, 213-modda)
 
 Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati alohida-alohida majlis oʻtkazadilar.
 

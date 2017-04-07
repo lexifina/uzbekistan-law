@@ -10,7 +10,9 @@ Oʻzbekiston Respublikasi Oliy Majlisining Senati mutlaq vakolatlariga:
 
 3) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Oliy sudini saylash;
 
-4) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Oliy xoʻjalik sudini saylash;
+4) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Sudyalar oliy kengashining raisini tayinlash;
+
+> (80-moddaning 4-bandi Oʻzbekiston Respublikasining 2017-yil 6-apreldagi OʻRQ-426-sonli Qonuni tahririda — OʻR QHT, 2017-y., 14-son, 213-modda)
 
 5) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasining raisini tayinlash hamda uni lavozimidan ozod etish;
 
