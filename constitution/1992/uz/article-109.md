@@ -4,16 +4,24 @@ Bob: XXII bob. Oʻzbekiston Respublikasining sud hokimiyati
 
 Oʻzbekiston Respublikasi Konstitutsiyaviy sudi:
 
-1) Oʻzbekiston Respublikasi qonunlarining va Oʻzbekiston Respublikasi Oliy Majlisi palatalari qarorlarining, Oʻzbekiston Respublikasi Prezidenti farmonlarining, hukumatning va mahalliy davlat hokimiyati organlari qarorlarining, Oʻzbekiston Respublikasining davlatlararo shartnomaviy va boshqa majburiyatlari Oʻzbekiston Respublikasi Konstitutsiyasiga mosligini aniqlaydi;
+1) Oʻzbekiston Respublikasi qonunlarining va Oʻzbekiston Respublikasi Oliy Majlisi palatalari qarorlarining, Oʻzbekiston Respublikasi Prezidenti farmonlari, qarorlari va farmoyishlarining, hukumat, mahalliy davlat hokimiyati organlari qarorlarining, Oʻzbekiston Respublikasi davlatlararo shartnomaviy va boshqa majburiyatlarining Oʻzbekiston Respublikasining Konstitutsiyasiga muvofiqligini aniqlaydi;
 
-2) Qoraqalpogʻiston Respublikasi Konstitutsiyasi Oʻzbekiston Respublikasining Konstitutsiyasiga, Qoraqalpogʻiston Respublikasi qonunlari Oʻzbekiston Respublikasining qonunlariga muvofiqligi toʻgʻrisida xulosa beradi;
+2) Oʻzbekiston Respublikasining Prezidenti tomonidan imzolanguniga qadar Oʻzbekiston Respublikasi konstitutsiyaviy qonunlarining, Oʻzbekiston Respublikasi xalqaro shartnomalarini ratifikatsiya qilish toʻgʻrisidagi Oʻzbekiston Respublikasi qonunlarining Oʻzbekiston Respublikasining Konstitutsiyasiga muvofiqligini aniqlaydi;
 
-3) Oʻzbekiston Respublikasining Konstitutsiyasi va qonunlari normalariga sharh beradi;
+3) Qoraqalpogʻiston Respublikasi Konstitutsiyasining Oʻzbekiston Respublikasining Konstitutsiyasiga, Qoraqalpogʻiston Respublikasi qonunlarining Oʻzbekiston Respublikasining qonunlariga muvofiqligi toʻgʻrisida xulosa beradi;
 
-4) Oʻzbekiston Respublikasining Konstitutsiyasi va qonunlari bilan berilgan vakolat doirasida boshqa ishlarni ham koʻrib chiqadi.
+4) Oʻzbekiston Respublikasining Konstitutsiyasi va qonunlari normalariga sharh beradi;
 
-Konstitutsiyaviy sudning qarorlari matbuotda eʼlon qilingan paytdan boshlab kuchga kiradi. Ular qatʼiy va ular ustidan shikoyat qilish mumkin emas.
+5) Oʻzbekiston Respublikasi Oliy sudining muayyan ishda qoʻllanilishi lozim boʻlgan normativ-huquqiy hujjatlarning Oʻzbekiston Respublikasining Konstitutsiyasiga muvofiqligi toʻgʻrisida sudlar tashabbusi bilan kiritilgan murojaatini koʻrib chiqadi;
 
-Konstitutsiyaviy sudni tashkil etish va uning faoliyat koʻrsatish tartibi qonun bilan belgilanadi.
+6) konstitutsiyaviy sudlov ishlarini yuritish amaliyotini umumlashtirish natijalari yuzasidan har yili Oʻzbekiston Respublikasi Oliy Majlisi palatalariga va Oʻzbekiston Respublikasi Prezidentiga mamlakatdagi konstitutsiyaviy qonuniylikning holati toʻgʻrisida axborot taqdim etadi;
 
-> (109-modda Oʻzbekiston Respublikasining 2003-yil 24-apreldagi 470-II-son Qonuni tahririda — Oliy Majlis Axborotnomasi, 2003-y., 3-4-son, 27-modda)
+7) Oʻzbekiston Respublikasining Konstitutsiyasi va qonunlari bilan berilgan vakolati doirasida boshqa ishlarni koʻrib chiqadi.
+
+Konstitutsiyaviy sudning hujjati rasmiy eʼlon qilingan kundan eʼtiboran kuchga kiradi.
+
+Konstitutsiyaviy sudning hujjati qatʼiy va uning ustidan shikoyat qilinishi mumkin emas.
+
+Konstitutsiyaviy sudni tashkil etish va uning faoliyati tartibi qonun bilan belgilanadi.
+
+> (109-modda Oʻzbekiston Respublikasining 2017-yil 31-maydagi OʻRQ-430-sonli Qonuni tahririda — OʻR QHT, 2017-y., 22-son, 406-modda)

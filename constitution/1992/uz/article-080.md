@@ -14,7 +14,7 @@ Oʻzbekiston Respublikasi Oliy Majlisining Senati mutlaq vakolatlariga:
 
 > (80-moddaning 4-bandi Oʻzbekiston Respublikasining 2017-yil 6-apreldagi OʻRQ-426-sonli Qonuni tahririda — OʻR QHT, 2017-y., 14-son, 213-modda)
 
-5) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasining raisini tayinlash hamda uni lavozimidan ozod etish;
+> (80-moddaning 5-bandi Oʻzbekiston Respublikasining 2017-yil 31-maydagi OʻRQ-430-sonli Qonuniga asosan oʻz kuchini yoʻqotgan — OʻR QHT, 2017-y., 22-son, 406-modda)
 
 6) Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasi Bosh prokurori va Hisob palatasi raisini tayinlash hamda ularni lavozimidan ozod etish toʻgʻrisidagi farmonlarini tasdiqlash;
 
@@ -30,7 +30,9 @@ Oʻzbekiston Respublikasi Oliy Majlisining Senati mutlaq vakolatlariga:
 
 11) Oʻzbekiston Respublikasi Bosh prokurorining taqdimiga binoan Oʻzbekiston Respublikasi Oliy Majlisining Senati aʼzosini daxlsizlik huquqidan mahrum etish toʻgʻrisidagi masalalarni hal etish;
 
-12) Oʻzbekiston Respublikasi Bosh prokurorining, Oʻzbekiston Respublikasi Tabiatni muhofaza qilish davlat qoʻmitasi raisining, Oʻzbekiston Respublikasi Markaziy banki Boshqaruvi raisining hisobotlarini eshitish;
+12) Oʻzbekiston Respublikasi Bosh prokurorining, Oʻzbekiston Respublikasi Markaziy banki Boshqaruvi raisining hisobotlarini eshitish;
+
+> (80-moddaning 12-bandi Oʻzbekiston Respublikasining 2017-yil 31-maydagi OʻRQ-430-sonli Qonuni tahririda — OʻR QHT, 2017-y., 22-son, 406-modda)
 
 13) oʻz faoliyatini tashkil etish va palataning ichki tartib qoidalari bilan bogʻliq masalalar yuzasidan qarorlar qabul qilish;
 
