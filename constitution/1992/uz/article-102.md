@@ -8,9 +8,11 @@ Viloyat va Toshkent shahar hokimi Oʻzbekiston Respublikasi Prezidenti tomonidan
 
 > (102-moddaning ikkinchi qismi Oʻzbekiston Respublikasining 2007-yil 11-apreldagi OʻRQ-89-son Qonuni tahririda — OʻR QHT, 2007-y., 15-son, 152-modda)
 
-Tuman va shaharlarning hokimlari tegishli viloyat hokimi tomonidan tayinlanadi va lavozimidan ozod qilinadi hamda tegishli xalq deputatlari Kengashi tomonidan tasdiqlanadi.
+Tuman va shaharlarning hokimlari viloyat, Toshkent shahar hokimi tomonidan tayinlanadi va lavozimidan ozod qilinadi hamda tegishli xalq deputatlari Kengashi tomonidan tasdiqlanadi.
 
-Shaharlardagi tumanlarning hokimlari tegishli shahar hokimi tomonidan tayinlanadi va lavozimidan ozod qilinadi hamda xalq deputatlari shahar Kengashi tomonidan tasdiqlanadi.
+> (102-moddaning uchinchi qismi Oʻzbekiston Respublikasining 2017-yil 29-avgustdagi OʻRQ-439-sonli Qonuni tahririda — OʻR QHT, 2017-y., 35-son, 914-modda)
+
+> (102-moddaning toʻrtinchi qismi Oʻzbekiston Respublikasining 2017-yil 29-avgustdagi OʻRQ-439-sonli Qonuniga asosan chiqarilgan — OʻR QHT, 2017-y., 35-son, 914-modda)
 
 Tumanlarga boʻysunadigan shaharlarning hokimlari tuman hokimi tomonidan tayinlanadi va lavozimidan ozod qilinadi hamda xalq deputatlari tuman Kengashi tomonidan tasdiqlanadi.
 
