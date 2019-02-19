@@ -20,7 +20,9 @@ Oʻzbekiston Respublikasi Oliy Majlisining Senati mutlaq vakolatlariga:
 
 > (80-moddaning 6-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
 
-7) Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasi Milliy xavfsizlik xizmati raisini tayinlash va uni lavozimidan ozod etish toʻgʻrisidagi farmonlarini tasdiqlash;
+7) Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasi Davlat xavfsizlik xizmati raisini tayinlash va uni lavozimidan ozod etish toʻgʻrisidagi farmonlarini tasdiqlash;
+
+> (80-moddaning 7-bandi Oʻzbekiston Respublikasining 2019-yil 18-fevraldagi OʻRQ-522-sonli Qonuni tahririda — Oʻzbekiston Respublikasi Oliy Majlisi palatalarining Axborotnomasi, 2019-y., 2-son, 47-modda)
 
 8) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasining chet davlatlardagi diplomatik va boshqa vakillarini tayinlash hamda ularni lavozimidan ozod etish;
 

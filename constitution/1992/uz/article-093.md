@@ -66,9 +66,9 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 23) amnistiya toʻgʻrisidagi hujjatlarni qabul qilish haqida Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdimnoma kiritadi va Oʻzbekiston Respublikasining sudlari tomonidan hukm qilingan shaxslarni afv etadi;
 
-24) Milliy xavfsizlik xizmati raisini tayinlaydi va lavozimidan ozod etadi, keyinchalik shu masalalarga doir farmonlarni Oʻzbekiston Respublikasi Oliy Majlisining Senati tasdigʻiga kiritadi;
+24) Davlat xavfsizlik xizmati raisini tayinlaydi va lavozimidan ozod etadi, keyinchalik shu masalalarga doir farmonlarni Oʻzbekiston Respublikasi Oliy Majlisining Senati tasdigʻiga kiritadi;
 
-> (93-modda birinchi qismining 24-bandi Oʻzbekiston Respublikasining 2014-yil 16-apreldagi OʻRQ-366-sonli Qonuni tahririda — OʻR QHT, 2014-y., 16-son, 176-modda)
+> (93-modda birinchi qismining 24-bandi Oʻzbekiston Respublikasining 2019-yil 18-fevraldagi OʻRQ-522-sonli Qonuni tahririda — Oʻzbekiston Respublikasi Oliy Majlisi palatalarining Axborotnomasi, 2019-y., 2-son, 47-modda)
 
 25) ushbu Konstitutsiya va Oʻzbekiston Respublikasining qonunlarida nazarda tutilgan boshqa vakolatlarni amalga oshiradi.
 
