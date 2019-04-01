@@ -42,7 +42,9 @@ Bosh vazir lavozimiga nomzod Oʻzbekiston Respublikasi Oliy Majlisida uning nomz
 
 Bosh vazir nomzodi uning uchun tegishincha Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputatlari va Senati aʼzolari umumiy sonining yarmidan koʻpi tomonidan ovoz berilgan taqdirda tasdiqlangan hisoblanadi.
 
-Oʻzbekiston Respublikasi Vazirlar Mahkamasining aʼzolari Bosh vazir taqdimiga binoan Oʻzbekiston Respublikasi Prezidenti tomonidan tasdiqlanadi.
+Oʻzbekiston Respublikasi Vazirlar Mahkamasining aʼzolari Bosh vazirning Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi maʼqullaganidan keyin kiritilgan taqdimiga binoan Oʻzbekiston Respublikasi Prezidenti tomonidan tasdiqlanadi.
+
+> (98-moddaning oʻn birinchi qismi Oʻzbekiston Respublikasining 2019-yil 5-martdagi OʻRQ-527-sonli Qonuni tahririda — Qonun hujjatlari maʼlumotlari milliy bazasi, 06.03.2019-y., 03/19/527/2706-son — 2019-yil 1-apreldan kuchga kiradi)
 
 Oʻzbekiston Respublikasi Bosh vaziri va Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi oʻrtasida ziddiyatlar doimiy tus olgan holda Qonunchilik palatasi deputatlari umumiy sonining kamida uchdan bir qismi tomonidan Oʻzbekiston Respublikasi Prezidenti nomiga rasman kiritilgan taklif boʻyicha Oʻzbekiston Respublikasi Oliy Majlisi palatalarining qoʻshma majlisi muhokamasiga Bosh vazirga nisbatan ishonchsizlik votumi bildirish haqidagi masala kiritiladi.
 

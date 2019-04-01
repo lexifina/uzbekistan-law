@@ -30,7 +30,9 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 > (93-modda birinchi qismining 10-bandi Oʻzbekiston Respublikasining 2014-yil 16-apreldagi OʻRQ-366-sonli Qonuni tahririda — OʻR QHT, 2014-y., 16-son, 176-modda)
 
-11) Oʻzbekiston Respublikasi Bosh vazirining taqdimiga binoan Oʻzbekiston Respublikasi Vazirlar Mahkamasi aʼzolarini tasdiqlaydi va lavozimlaridan ozod qiladi;
+11) Oʻzbekiston Respublikasi Bosh vazirining Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi maʼqullaganidan keyin kiritilgan taqdimiga binoan Oʻzbekiston Respublikasi Vazirlar Mahkamasi aʼzolarini tasdiqlaydi va lavozimlaridan ozod qiladi;
+
+> (93-modda birinchi qismining 11-bandi Oʻzbekiston Respublikasining 2019-yil 5-martdagi OʻRQ-527-sonli Qonuni tahririda — Qonun hujjatlari maʼlumotlari milliy bazasi, 06.03.2019-y., 03/19/527/2706-son — 2019-yil 1-apreldan kuchga kiradi)
 
 12) Oʻzbekiston Respublikasi Bosh prokurori va Hisob palatasi raisini tayinlaydi va ularni lavozimidan ozod qiladi, keyinchalik bu masalalarni Oʻzbekiston Respublikasi Oliy Majlisining Senati tasdigʻiga kiritadi;
 
