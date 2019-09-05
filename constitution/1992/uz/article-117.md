@@ -8,13 +8,19 @@ Oʻzbekiston Respublikasi Prezidenti saylovi, Oʻzbekiston Respublikasi Oliy Maj
 
 Oʻzbekiston Respublikasi Oliy Majlisining Senati aʼzolari Qoraqalpogʻiston Respublikasi Joʻqorgʻi Kengesi, viloyatlar, tumanlar va shaharlar davlat hokimiyati vakillik organlari deputatlarining tegishli qoʻshma majlislarida mazkur deputatlar saylanganidan soʻng bir oy ichida ular orasidan yashirin ovoz berish yoʻli bilan saylanadilar.
 
-Sud tomonidan muomalaga layoqatsiz deb topilgan fuqarolar, shuningdek sud hukmi bilan ozodlikdan mahrum etish joylarida saqlanayotgan shaxslar saylanishi mumkin emas va saylovda qatnashmaydilar. Boshqa har qanday hollarda fuqarolarning saylov huquqlarini toʻgʻridan toʻgʻri yoki bilvosita cheklashga yoʻl qoʻyilmaydi.
+Sud tomonidan muomalaga layoqatsiz deb topilgan fuqarolar, shuningdek sud hukmi bilan ozodlikdan mahrum etish joylarida saqlanayotgan shaxslar saylanishi mumkin emas.
+
+Sud tomonidan muomalaga layoqatsiz deb topilgan, shuningdek ogʻir va oʻta ogʻir jinoyatlar sodir etganligi uchun sudning hukmi bilan ozodlikdan mahrum etish joylarida saqlanayotgan shaxslar saylovda ishtirok etmaydi. Boshqa har qanday hollarda fuqarolarning saylov huquqlarini toʻgʻridan toʻgʻri yoki bilvosita cheklashga yoʻl qoʻyilmaydi.
+
+> (117-moddaning toʻrtinchi qismi Oʻzbekiston Respublikasining 2019-yil 4-sentabrdagi OʻRQ-563-sonli Qonuniga asosan toʻrtinchi va beshinchi qismlar bilan almashtirilgan — Qonun hujjatlari maʼlumotlari milliy bazasi, 05.09.2019-y., 03/19/563/3685-son)
 
 Oʻzbekiston Respublikasi fuqarosi bir vaqtning oʻzida ikkidan ortiq davlat hokimiyati vakillik organining deputati boʻlishi mumkin emas.
 
 Oʻzbekiston Respublikasi Prezidenti saylovini, Oʻzbekiston Respublikasi Oliy Majlisiga saylovni, shuningdek Oʻzbekiston Respublikasi referendumini tashkil etish va oʻtkazish uchun Oʻzbekiston Respublikasi Oliy Majlisi tomonidan faoliyatining asosiy prinsiplari mustaqillik, qonuniylik, kollegiallik, oshkoralik va adolatlilikdan iborat boʻlgan Oʻzbekiston Respublikasi Markaziy saylov komissiyasi tuziladi.
 
-Oʻzbekiston Respublikasi Markaziy saylov komissiyasi oʻz faoliyatini doimiy asosda amalga oshiradi va oʻz faoliyatida Oʻzbekiston Respublikasi Konstitutsiyasiga, Oʻzbekiston Respublikasining saylov toʻgʻrisidagi hamda referendum toʻgʻrisidagi qonunlariga va boshqa qonunlarga amal qiladi.
+Oʻzbekiston Respublikasi Markaziy saylov komissiyasi oʻz faoliyatini doimiy asosda amalga oshiradi va oʻz faoliyatida Oʻzbekiston Respublikasi Konstitutsiyasiga va boshqa qonunlarga amal qiladi.
+
+> (117-moddaning sakkizinchi qismi Oʻzbekiston Respublikasining 2019-yil 4-sentabrdagi OʻRQ-563-sonli Qonuni tahririda — Qonun hujjatlari maʼlumotlari milliy bazasi, 05.09.2019-y., 03/19/563/3685-son)
 
 Oʻzbekiston Respublikasi Markaziy saylov komissiyasining aʼzolari Qoraqalpogʻiston Respublikasi Joʻqorgʻi Kengesining, xalq deputatlari viloyatlar va Toshkent shahar Kengashlarining tavsiyasi boʻyicha Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati tomonidan saylanadi.
 
