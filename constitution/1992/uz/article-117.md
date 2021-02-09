@@ -4,7 +4,9 @@ Bob: XXIII bob. Saylov tizimi
 
 Oʻzbekiston Respublikasining fuqarolari davlat hokimiyati vakillik organlariga saylash va saylanish huquqiga egadirlar. Har bir saylovchi bir ovozga ega. Ovoz berish huquqi, oʻz xohish irodasini bildirish tengligi va erkinligi qonun bilan kafolatlanadi.
 
-Oʻzbekiston Respublikasi Prezidenti saylovi, Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasiga hamda Qoraqalpogʻiston Respublikasi Joʻqorgʻi Kengesiga, viloyatlar, tumanlar, shaharlar davlat hokimiyati vakillik organlariga saylov tegishincha ularning konstitutsiyaviy vakolat muddati tugaydigan yilda — dekabr oyi uchinchi oʻn kunligining birinchi yakshanbasida oʻtkaziladi. Saylovlar umumiy, teng va toʻgʻridan toʻgʻri saylov huquqi asosida yashirin ovoz berish yoʻli bilan oʻtkaziladi. Oʻzbekiston Respublikasining oʻn sakkiz yoshga toʻlgan fuqarolari saylash huquqiga egadirlar.
+Oʻzbekiston Respublikasi Prezidenti saylovi, Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasiga hamda Qoraqalpogʻiston Respublikasi Joʻqorgʻi Kengesiga, viloyatlar, tumanlar, shaharlar davlat hokimiyati vakillik organlariga saylov tegishincha ularning konstitutsiyaviy vakolat muddati tugaydigan yilda — oktyabr oyi uchinchi oʻn kunligining birinchi yakshanbasida oʻtkaziladi. Saylovlar umumiy, teng va toʻgʻridan toʻgʻri saylov huquqi asosida yashirin ovoz berish yoʻli bilan oʻtkaziladi. Oʻzbekiston Respublikasining oʻn sakkiz yoshga toʻlgan fuqarolari saylash huquqiga egadirlar.
+
+> (117-moddaning ikkinchi qismi Oʻzbekiston Respublikasining 2021-yil 8-fevraldagi OʻRQ-670-sonli Qonuni tahririda — Qonun hujjatlari maʼlumotlari milliy bazasi, 09.02.2021-y., 03/21/670/0089-son)
 
 Oʻzbekiston Respublikasi Oliy Majlisining Senati aʼzolari Qoraqalpogʻiston Respublikasi Joʻqorgʻi Kengesi, viloyatlar, tumanlar va shaharlar davlat hokimiyati vakillik organlari deputatlarining tegishli qoʻshma majlislarida mazkur deputatlar saylanganidan soʻng bir oy ichida ular orasidan yashirin ovoz berish yoʻli bilan saylanadilar.
 
@@ -18,9 +20,9 @@ Oʻzbekiston Respublikasi fuqarosi bir vaqtning oʻzida ikkidan ortiq davlat hok
 
 Oʻzbekiston Respublikasi Prezidenti saylovini, Oʻzbekiston Respublikasi Oliy Majlisiga saylovni, shuningdek Oʻzbekiston Respublikasi referendumini tashkil etish va oʻtkazish uchun Oʻzbekiston Respublikasi Oliy Majlisi tomonidan faoliyatining asosiy prinsiplari mustaqillik, qonuniylik, kollegiallik, oshkoralik va adolatlilikdan iborat boʻlgan Oʻzbekiston Respublikasi Markaziy saylov komissiyasi tuziladi.
 
-Oʻzbekiston Respublikasi Markaziy saylov komissiyasi oʻz faoliyatini doimiy asosda amalga oshiradi va oʻz faoliyatida Oʻzbekiston Respublikasi Konstitutsiyasiga va boshqa qonunlarga amal qiladi.
+Oʻzbekiston Respublikasi Markaziy saylov komissiyasi oʻz faoliyatini doimiy asosda amalga oshiradi va oʻz faoliyatida Oʻzbekiston Respublikasi Konstitutsiyasiga va boshqa qonun hujjatlariga amal qiladi.
 
-> (117-moddaning sakkizinchi qismi Oʻzbekiston Respublikasining 2019-yil 4-sentabrdagi OʻRQ-563-sonli Qonuni tahririda — Qonun hujjatlari maʼlumotlari milliy bazasi, 05.09.2019-y., 03/19/563/3685-son)
+> (117-moddaning sakkizinchi qismi Oʻzbekiston Respublikasining 2021-yil 8-fevraldagi OʻRQ-671-sonli Qonuni tahririda — Qonun hujjatlari maʼlumotlari milliy bazasi, 09.02.2021-y., 03/21/671/0093-son)
 
 Oʻzbekiston Respublikasi Markaziy saylov komissiyasining aʼzolari Qoraqalpogʻiston Respublikasi Joʻqorgʻi Kengesining, xalq deputatlari viloyatlar va Toshkent shahar Kengashlarining tavsiyasi boʻyicha Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati tomonidan saylanadi.
 

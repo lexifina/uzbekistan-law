@@ -18,7 +18,9 @@ Vazirlar Mahkamasi:
 
 6) ushbu Konstitutsiya va Oʻzbekiston Respublikasi qonunlarida nazarda tutilgan boshqa vakolatlarni amalga oshiradi.
 
-Vazirlar Mahkamasi konstitutsiyaviy normalar doirasida va amaldagi qonun hujjatlariga muvofiq Oʻzbekiston Respublikasining butun hududidagi barcha organlar, korxonalar, muassasalar, tashkilotlar, mansabdor shaxslar va fuqarolar tomonidan bajarilishi majburiy boʻlgan qarorlar va farmoyishlar chiqaradi.
+Vazirlar Mahkamasi konstitutsiyaviy normalar doirasida va amaldagi qonunchilikka muvofiq Oʻzbekiston Respublikasining butun hududidagi barcha organlar, korxonalar, muassasalar, tashkilotlar, mansabdor shaxslar va fuqarolar tomonidan bajarilishi majburiy boʻlgan qarorlar va farmoyishlar chiqaradi.
+
+> (98-moddaning uchinchi qismi Oʻzbekiston Respublikasining 2021-yil 8-fevraldagi OʻRQ-671-sonli Qonun i tahririda — Qonun hujjatlari maʼlumotlari milliy bazasi, 09.02.2021-y., 03/21/671/0093-son)
 
 Vazirlar Mahkamasi oʻz faoliyatida Oʻzbekiston Respublikasi Oliy Majlisi va Oʻzbekiston Respublikasi Prezidenti oldida javobgardir.
 

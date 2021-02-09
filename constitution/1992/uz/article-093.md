@@ -50,9 +50,9 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 > (93-modda birinchi qismining 15-bandi Oʻzbekiston Respublikasining 2011-yil 18-apreldagi OʻRQ-284-sonli Qonuni tahririda — OʻR QHT, 2011-y., 16-son, 159-modda)
 
-16) respublika davlat boshqaruvi organlarining va hokimlarning qabul qilgan hujjatlarini ular qonun hujjatlari normalariga nomuvofiq boʻlgan hollarda toʻxtatadi, bekor qiladi; Oʻzbekiston Respublikasi Vazirlar Mahkamasi majlislarida raislik qilishga haqli;
+16) respublika davlat boshqaruvi organlarining va hokimlarning qabul qilgan hujjatlarini ular qonunchilik normalariga nomuvofiq boʻlgan hollarda toʻxtatadi, bekor qiladi; Oʻzbekiston Respublikasi Vazirlar Mahkamasi majlislarida raislik qilishga haqli;
 
-> (93-modda birinchi qismining 16-bandi Oʻzbekiston Respublikasining 2014-yil 16-apreldagi OʻRQ-366-sonli Qonuni tahririda — OʻR QHT, 2014-y., 16-son, 176-modda)
+> (93-modda birinchi qismining 16-bandi Oʻzbekiston Respublikasining 2021-yil 8-fevraldagi OʻRQ-671-sonli Qonuni tahririda — Qonun hujjatlari maʼlumotlari milliy bazasi, 09.02.2021-y., 03/21/671/0093-son)
 
 17) Oʻzbekiston Respublikasining qonunlarini imzolaydi va eʼlon qiladi; qonunga oʻz eʼtirozlarini ilova etib, uni takroran muhokama qilish va ovozga qoʻyish uchun Oʻzbekiston Respublikasi Oliy Majlisiga qaytarishga haqli;
 

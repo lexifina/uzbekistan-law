@@ -16,4 +16,6 @@ atrof-muhitni muhofaza qilish;
 
 fuqarolik holati aktlarini qayd etishni taʼminlash;
 
-normativ hujjatlarni qabul qilish hamda Oʻzbekiston Respublikasi Konstitutsiyasiga va Oʻzbekiston Respublikasi qonunlariga zid kelmaydigan boshqa vakolatlarni amalga oshirish.
+normativ hujjatlarni qabul qilish hamda Oʻzbekiston Respublikasi Konstitutsiyasiga va Oʻzbekiston Respublikasi qonunchiligiga zid kelmaydigan boshqa vakolatlarni amalga oshirish.
+
+> (100-moddaning sakkizinchi xatboshisi Oʻzbekiston Respublikasining 2021-yil 8-fevraldagi OʻRQ-671-sonli Qonuni tahririda — Qonun hujjatlari maʼlumotlari milliy bazasi, 09.02.2021-y., 03/21/671/0093-son)

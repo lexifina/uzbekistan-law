@@ -2,9 +2,9 @@
 Boʻlim: BEShINChI BOʻLIM. DAVLAT HOKIMIYATINING TAShKIL ETILIShI
 Bob: XXII bob. Oʻzbekiston Respublikasining sud hokimiyati
 
-Oʻzbekiston Respublikasida sud tizimi Oʻzbekiston Respublikasi Konstitutsiyaviy sudi, Oʻzbekiston Respublikasi Oliy sudi, harbiy sudlar, Qoraqalpogʻiston Respublikasi fuqarolik va jinoyat ishlari boʻyicha sudlari, fuqarolik va jinoyat ishlari boʻyicha viloyatlar va Toshkent shahar sudlari, Qoraqalpogʻiston Respublikasi, viloyatlar va Toshkent shahar iqtisodiy va maʼmuriy sudlari, fuqarolik ishlari boʻyicha tumanlararo, tuman, shahar sudlari, jinoyat ishlari boʻyicha tuman, shahar sudlari, tumanlararo, tuman, shahar iqtisodiy sudlari va tuman, shahar maʼmuriy sudlaridan iborat.
+Oʻzbekiston Respublikasida sud tizimi Oʻzbekiston Respublikasi Konstitutsiyaviy sudi, Oʻzbekiston Respublikasi Oliy sudi, harbiy sudlar, Qoraqalpogʻiston Respublikasi sudi, viloyatlar va Toshkent shahar sudlari, Qoraqalpogʻiston Respublikasi maʼmuriy sudi, viloyatlar va Toshkent shahar maʼmuriy sudlari, fuqarolik ishlari boʻyicha tumanlararo, tuman, shahar sudlari, jinoyat ishlari boʻyicha tuman, shahar sudlari, tumanlararo, tuman, shahar iqtisodiy sudlari va tumanlararo maʼmuriy sudlardan iboratdir.
 
-> (107-moddaning birinchi qismi Oʻzbekiston Respublikasining 2017-yil 6-apreldagi OʻRQ-426-sonli Qonuni tahririda — OʻR QHT, 2017-y., 14-son, 213-modda)
+> (107-moddaning birinchi qismi Oʻzbekiston Respublikasining 2021-yil 8-fevraldagi OʻRQ-671-sonli Qonuni tahririda — Qonun hujjatlari maʼlumotlari milliy bazasi, 09.02.2021-y., 03/21/671/0093-son)
 
 Sudlarni tashkil etish va ularning faoliyat koʻrsatish tartibi qonun bilan belgilanadi.
 
