@@ -1,0 +1,7 @@
+# 77-modda
+Boʻlim: UCHINCHI BOʻLIM. JAMIYAT VA SHAXS
+Bob: XIV bob. Oila, bolalar va yoshlar
+
+Ota-onalar va ularning oʻrnini bosuvchi shaxslar oʻz farzandlarini voyaga yetguniga qadar boqishi, ularning tarbiyasi, taʼlim olishi, sogʻlom, toʻlaqonli va har tomonlama kamol topishi xususida gʻamxoʻrlik qilishga majburdirlar.
+
+Davlat va jamiyat yetim bolalarni hamda ota-onasining vasiyligidan mahrum boʻlgan bolalarni boqishni, tarbiyalashni, ularning taʼlim olishini, sogʻlom, toʻlaqonli va har tomonlama kamol topishini taʼminlaydi, shu maqsadda xayriya faoliyatini ragʻbatlantiradi.

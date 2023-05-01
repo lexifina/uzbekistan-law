@@ -1,0 +1,13 @@
+# 151-modda
+Boʻlim: BESHINCHI BOʻLIM. DAVLAT HOKIMIYATINING TASHKIL ETILISHI
+Bob: XXVI bob. Moliya, pul va bank tizimi
+
+Oʻzbekiston Respublikasining bank tizimi Oʻzbekiston Respublikasi Markaziy bankidan va banklardan iboratdir.
+
+Oʻzbekiston Respublikasi Markaziy banki pul-kredit va valyuta siyosatini ishlab chiqadi hamda amalga oshiradi.
+
+Oʻzbekiston Respublikasi Markaziy banki mamlakatda banklar faoliyatini tartibga solishni amalga oshiradi, bank va toʻlov tizimlarining barqaror faoliyat koʻrsatishini taʼminlaydi.
+
+Oʻzbekiston Respublikasi Markaziy banki oʻz vazifalarini bajarishda mustaqildir.
+
+Oʻzbekiston Respublikasi Markaziy bankining faoliyatini tashkil etish tartibi qonun bilan belgilanadi.

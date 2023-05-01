@@ -1,0 +1,11 @@
+# 132-modda
+Boʻlim: BESHINCHI BOʻLIM. DAVLAT HOKIMIYATINING TASHKIL ETILISHI
+Bob: XXIII bob. Sud hokimiyati
+
+Oʻzbekiston Respublikasi Konstitutsiyaviy sudi qonun chiqaruvchi va ijro etuvchi hokimiyat hujjatlarining Konstitutsiyaga muvofiqligi toʻgʻrisidagi ishlarni koʻradi.
+
+Konstitutsiyaviy sud Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Oliy Majlisining Senati tomonidan Oʻzbekiston Respublikasi Sudyalar oliy kengashi tavsiya etgan siyosat va huquq sohasidagi mutaxassislar orasidan, Qoraqalpogʻiston Respublikasi vakilini qoʻshgan holda saylanadi.
+
+Konstitutsiyaviy sudning sudyalari qayta saylanish huquqisiz oʻn yillik muddatga saylanadi.
+
+Oʻzbekiston Respublikasi Konstitutsiyaviy sudi oʻz tarkibidan Oʻzbekiston Respublikasi Konstitutsiyaviy sudining raisini va uning oʻrinbosarini besh yillik muddatga saylaydi.

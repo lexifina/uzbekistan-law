@@ -1,0 +1,7 @@
+# 56-modda
+Boʻlim: IKKINCHI BOʻLIM. INSON VA FUQARONING ASOSIY HUQUQLARI, ERKINLIKLARI VA BURCHLARI
+Bob: X bob. Inson hamda fuqaroning huquq va erkinliklari kafolatlari
+
+Inson huquqlari boʻyicha milliy institutlar inson huquqlari va erkinliklarini himoya qilishning mavjud shakllari hamda vositalarini toʻldiradi, fuqarolik jamiyatini rivojlantirishga va inson huquqlari madaniyatini yuksaltirishga koʻmaklashadi.
+
+Davlat inson huquqlari boʻyicha milliy institutlar faoliyatini tashkil etish uchun shart-sharoitlar yaratadi.

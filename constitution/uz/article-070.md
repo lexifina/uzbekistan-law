@@ -1,0 +1,7 @@
+# 70-modda
+Boʻlim: UCHINCHI BOʻLIM. JAMIYAT VA SHAXS
+Bob: XIII bob. Fuqarolik jamiyati institutlari
+
+Oʻzbekiston Respublikasida kasaba uyushmalari, siyosiy partiyalar, olimlarning jamiyatlari, xotin-qizlar tashkilotlari, faxriylar, yoshlar va nogironligi boʻlgan shaxslar tashkilotlari, ijodiy uyushmalar, ommaviy harakatlar hamda fuqarolarning boshqa birlashmalari jamoat birlashmalari sifatida eʼtirof etiladi.
+
+Jamoat birlashmalarini tarqatib yuborish, ularning faoliyatini taqiqlab yoki cheklab qoʻyish faqat sud qarori asosidagina amalga oshiriladi.

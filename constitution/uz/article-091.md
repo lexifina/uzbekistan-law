@@ -1,0 +1,9 @@
+# 91-modda
+Boʻlim: BESHINCHI BOʻLIM. DAVLAT HOKIMIYATINING TASHKIL ETILISHI
+Bob: XVIII bob. Oʻzbekiston Respublikasi Oliy Majlisi
+
+Oʻzbekiston Respublikasining Oliy Majlisi oliy davlat vakillik organi boʻlib, qonun chiqaruvchi hokimiyatni amalga oshiradi.
+
+Oʻzbekiston Respublikasi Oliy Majlisi ikki palatadan — Qonunchilik palatasi (quyi palata) va Senatdan (yuqori palata) iborat.
+
+Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati vakolat muddati — besh yil.

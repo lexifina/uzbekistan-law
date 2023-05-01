@@ -1,0 +1,11 @@
+# 98-modda
+Boʻlim: BESHINCHI BOʻLIM. DAVLAT HOKIMIYATINING TASHKIL ETILISHI
+Bob: XVIII bob. Oʻzbekiston Respublikasi Oliy Majlisi
+
+Qonunchilik tashabbusi huquqiga Oʻzbekiston Respublikasi Prezidenti, davlat hokimiyatining oliy vakillik organi orqali Qoraqalpogʻiston Respublikasi, Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputatlari, Oʻzbekiston Respublikasi Vazirlar Mahkamasi ega. Oʻzbekiston Respublikasining Konstitutsiyaviy sudi, Oliy sudi va Bosh prokurori ham oʻz vakolatlari jumlasiga kiritilgan masalalar boʻyicha qonunchilik tashabbusi huquqiga egadir.
+
+Qonunchilik tashabbusi huquqi qonun loyihasini qonunchilik tashabbusi huquqi subyektlari tomonidan Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasiga kiritish orqali amalga oshiriladi.
+
+Oʻzbekiston Respublikasining saylov huquqiga ega boʻlgan, yuz ming nafardan kam boʻlmagan fuqarolari, Oʻzbekiston Respublikasi Oliy Majlisining Senati, Oʻzbekiston Respublikasi Oliy Majlisining Inson huquqlari boʻyicha vakili (ombudsman), Oʻzbekiston Respublikasi Markaziy saylov komissiyasi qonunchilik takliflarini qonunchilik tashabbusi tartibida Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasiga kiritishga haqli.
+
+Qonun loyihalarini, qonunchilik takliflarini kiritish va koʻrib chiqish tartibi qonun bilan belgilanadi.
