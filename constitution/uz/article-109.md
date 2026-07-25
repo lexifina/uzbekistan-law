@@ -50,7 +50,15 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 23) amnistiya toʻgʻrisidagi hujjatlarni qabul qilish haqida Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdimnomalar kiritadi va Oʻzbekiston Respublikasining sudlari tomonidan hukm qilingan shaxslarni afv etadi;
 
-24) Oʻzbekiston Respublikasi Prezidenti huzuridagi Xavfsizlik kengashini tuzadi va unga boshchilik qiladi, oʻz vakolatlari amalga oshirilishini taʼminlash maqsadida Oʻzbekiston Respublikasi Prezidenti Administratsiyasini, shuningdek Oʻzbekiston Respublikasi Prezidenti huzuridagi maslahat-kengash organlarini va boshqa organlarni shakllantiradi;
+24) Oʻzbekiston Respublikasi Prezidenti huzuridagi Xavfsizlik kengashini tuzadi va unga boshchilik qiladi, shuningdek Oʻzbekiston Respublikasi Prezidenti huzuridagi maslahat-kengash organlarini hamda boshqa organlarni shakllantiradi;
+
+> (109-modda birinchi qismining 24-bandi Oʻzbekiston Respublikasining 2026-yil 13-iyuldagi OʻRQ-1158-sonli Konstitutsiyaviy Qonuni tahririda — Qonunchilik maʼlumotlari milliy bazasi, 14.07.2026-y., 03/26/1158/0727-son. Kuchga kirish sanasi — 2026-yil 25-iyul)
+
+24<sup>1</sup>) Oʻzbekiston Respublikasi Prezidenti oʻz vakolatlarini amalga oshirishni tashkiliy, huquqiy, tahliliy jihatdan taʼminlash maqsadida Oʻzbekiston Respublikasi Prezidenti Administratsiyasini shakllantiradi hamda uning Rahbarini tayinlaydi.
+
+Oʻzbekiston Respublikasi Prezidenti Administratsiyasining huquqiy maqomi, asosiy vazifalari, faoliyatini tashkil etish tartibi va vakolatlari qonun bilan belgilanadi;
+
+> (109-moddaning birinchi qismi Oʻzbekiston Respublikasining 2026-yil 13-iyuldagi OʻRQ-1158-sonli Konstitutsiyaviy Qonuniga asosan 24<sup>1</sup>-band bilan toʻldirilgan — Qonunchilik maʼlumotlari milliy bazasi, 14.07.2026-y., 03/26/1158/0727-son. Kuchga kirish sanasi — 2026-yil 25-iyul)
 
 25) ushbu Konstitutsiya va qonunlarda nazarda tutilgan boshqa vakolatlarni amalga oshiradi.
 
