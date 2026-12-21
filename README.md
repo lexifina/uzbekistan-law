@@ -1,24 +1,26 @@
-# Uzbekistan: law history
+# Oʻzbekiston: qonunlar tarixi
 
-This repository will hold the legislation of Uzbekistan (UZ) as a history: one file per provision and one commit per law taking effect, dated by the day it took force, with the law that made each change as the commit author. It follows the shared design of [lexifina/global-law](https://github.com/lexifina/global-law), which places it at `uz/` in the world tree.
+**Oʻzbekcha** · **[Read it in English](README.en.md)**
 
-**Status:** no law yet. This first commit records where the law of Uzbekistan can be read and what a build would need.
+Bu repozitoriy Oʻzbekiston (UZ) qonunchiligini tarix sifatida saqlaydi: har bir qoida uchun bitta fayl va kuchga kirgan har bir qonun uchun bitta commit, u kuchga kirgan kun bilan sanalangan, har bir oʻzgarishni kiritgan qonun esa commit muallifi sifatida. U [lexifina/global-law](https://github.com/lexifina/global-law) ning umumiy tuzilishiga amal qiladi, u esa bu repozitoriyni jahon daraxtida `uz/` ga joylashtiradi.
 
-**Can it be built?** Past versions by date are online, but with no API or bulk download, so a build has to read the site page by page.
+**Holati:** hali qonun yoʻq. Bu birinchi commit Oʻzbekiston qonunlarini qayerda oʻqish mumkinligini va qurish uchun nima kerakligini qayd etadi.
 
-**This commit is a placeholder.** The first real build must replace this history from scratch and force-push. It must never append law commits on top of it: they are dated by when each law took effect, often decades earlier, so dates in `main` would run backwards and break every on-date lookup. Builders should refuse to append when the root commit is this placeholder (its subject ends "sources, before any law").
+**Uni qurish mumkinmi?** Sanalar boʻyicha oʻtgan tahrirlar internetda mavjud, ammo API yoki ommaviy yuklab olish imkoni yoʻq, shuning uchun qurish saytni sahifama-sahifa oʻqishi kerak.
 
-**Official sources**
+**Bu commit vaqtinchalik oʻrinbosardir.** Birinchi haqiqiy qurish bu tarixni noldan almashtirishi va force-push qilishi kerak. U hech qachon uning ustiga qonun commitlarini qoʻshmasligi kerak: ular har bir qonun kuchga kirgan kun bilan, koʻpincha oʻn yilliklar oldin, sanalanadi, shuning uchun `main` dagi sanalar orqaga ketadi va sana boʻyicha har bir qidiruvni buzadi. Ildiz commit shu oʻrinbosar boʻlsa (uning sarlavhasi "sources, before any law" bilan tugaydi), quruvchilar qoʻshishdan bosh tortishi kerak.
 
-- [Lex.uz](https://lex.uz): Keeps editions, in Russian and English too.
+**Rasmiy manbalar**
 
-All sources, with their status, are in [SOURCES.md](SOURCES.md). How these files were made is in [REPRODUCE.md](REPRODUCE.md).
+- [Lex.uz](https://lex.uz): tahrirlarni saqlaydi, rus va ingliz tillarida ham.
 
-This repository describes sources; it is not legal advice and holds no legal text yet.
-## Visualisations
+Barcha manbalar, holati bilan, [SOURCES.md](SOURCES.md) da. Bu fayllar qanday yaratilgani [REPRODUCE.md](REPRODUCE.md) da.
 
-- [visualisations/](visualisations/): charts drawn from this repository. Not drawn yet.
+Bu repozitoriy manbalarni tasvirlaydi; u huquqiy maslahat emas va hali huquqiy matnni oʻz ichiga olmaydi.
+## Vizualizatsiyalar
 
-## How it is checked
+- [visualisations/](visualisations/): bu repozitoriydan chizilgan diagrammalar. Hali chizilmagan.
 
-- [vulnerabilities/](vulnerabilities/): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
+## Qanday tekshiriladi
+
+- [vulnerabilities/](vulnerabilities/): global-law detektorlari topgan va qoʻlda tekshirilgan, bu qonundagi ehtimoliy tahririy xatolar. Hali ishga tushirilmagan.
