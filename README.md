@@ -8,7 +8,7 @@ Bu repozitoriy Oʻzbekiston (UZ) qonunchiligini tarix sifatida saqlaydi: har bir
 
 **Uni qurish mumkinmi?** Sanalar boʻyicha oʻtgan tahrirlar internetda mavjud, ammo API yoki ommaviy yuklab olish imkoni yoʻq, shuning uchun qurish saytni sahifama-sahifa oʻqishi kerak.
 
-**Commit sanalari tartibda emas.** Konstitutsiya tahrirlari faqat manbalarni qayd etgan birinchi commit ustiga, 1992-yilgi tahrirlar esa 2023-yilgi matndan keyin qoʻshilgan, shuning uchun `main` dagi sanalar orqaga ketadi. Sanani `git log --before` bilan emas, `In-force:` treylerlaridan oʻqing; toʻliq qurish bu tarixni sana tartibida qayta qurishi kerak.
+**Sanalar.** Har bir tahrir kuchga kirgan kuni bilan sanalanadi va uni `In-force:` treylerida saqlaydi; `main` sana tartibida (2026-yil 21-dekabrda qayta qurilgan, 2023-yilgi matndan keyin qoʻshilgan 1992-yilgi tahrirlar oʻz oʻrniga qoʻyilganda).
 
 **Rasmiy manbalar**
 

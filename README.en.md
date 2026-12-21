@@ -8,7 +8,7 @@ This repository will hold the legislation of Uzbekistan (UZ) as a history: one f
 
 **Can it be built?** Past versions by date are online, but with no API or bulk download, so a build has to read the site page by page.
 
-**Commit dates are not in order.** The Constitution's versions were added on top of the first commit, which recorded only the sources, and the 1992 editions after the 2023 text, so dates in `main` run backwards. Read a date from the `In-force:` trailers, not with `git log --before`; a full build should rebuild this history in date order.
+**Dates.** Each version is dated by the day it took effect and carries it in an `In-force:` trailer; `main` runs in date order (rebuilt on 21 December 2026, when the 1992 editions, added after the 2023 text, were put in their place).
 
 **Official sources**
 
