@@ -4,11 +4,11 @@
 
 Bu repozitoriy Oʻzbekiston (UZ) qonunchiligini tarix sifatida saqlaydi: har bir qoida uchun bitta fayl va kuchga kirgan har bir qonun uchun bitta commit, u kuchga kirgan kun bilan sanalangan, har bir oʻzgarishni kiritgan qonun esa commit muallifi sifatida. U [lexifina/global-law](https://github.com/lexifina/global-law) ning umumiy tuzilishiga amal qiladi, u esa bu repozitoriyni jahon daraxtida `uz/` ga joylashtiradi.
 
-**Holati:** hali qonun yoʻq. Bu birinchi commit Oʻzbekiston qonunlarini qayerda oʻqish mumkinligini va qurish uchun nima kerakligini qayd etadi.
+**Hozir unda nima bor:** faqat Konstitutsiya. [`constitution/`](constitution/README.md) da 2026-yil 13-iyuldagi OʻRQ-1158-son Konstitutsiyaviy qonun bilan oʻzgartirilgan 2023-yilgi Konstitutsiya (amaldagi matn, 2026-yil 25-iyuldan kuchda), [`constitution/1992/`](constitution/1992/README.md) da esa 1992-yilgi Konstitutsiyaning 1992-yil 8-dekabrdan 2023-yil 1-mayda almashtirilgunga qadar barcha tahrirlari (16 ta tahrir), har biri oʻzbek (lotin va kirill yozuvida) va rus tillarida, Lex.uz dan. Har bir tahrir oʻz kunini `In-force:` treylerida saqlaydi. Boshqa qonunlar hali yoʻq.
 
 **Uni qurish mumkinmi?** Sanalar boʻyicha oʻtgan tahrirlar internetda mavjud, ammo API yoki ommaviy yuklab olish imkoni yoʻq, shuning uchun qurish saytni sahifama-sahifa oʻqishi kerak.
 
-**Bu commit vaqtinchalik oʻrinbosardir.** Birinchi haqiqiy qurish bu tarixni noldan almashtirishi va force-push qilishi kerak. U hech qachon uning ustiga qonun commitlarini qoʻshmasligi kerak: ular har bir qonun kuchga kirgan kun bilan, koʻpincha oʻn yilliklar oldin, sanalanadi, shuning uchun `main` dagi sanalar orqaga ketadi va sana boʻyicha har bir qidiruvni buzadi. Ildiz commit shu oʻrinbosar boʻlsa (uning sarlavhasi "sources, before any law" bilan tugaydi), quruvchilar qoʻshishdan bosh tortishi kerak.
+**Commit sanalari tartibda emas.** Konstitutsiya tahrirlari faqat manbalarni qayd etgan birinchi commit ustiga, 1992-yilgi tahrirlar esa 2023-yilgi matndan keyin qoʻshilgan, shuning uchun `main` dagi sanalar orqaga ketadi. Sanani `git log --before` bilan emas, `In-force:` treylerlaridan oʻqing; toʻliq qurish bu tarixni sana tartibida qayta qurishi kerak.
 
 **Rasmiy manbalar**
 
@@ -16,7 +16,7 @@ Bu repozitoriy Oʻzbekiston (UZ) qonunchiligini tarix sifatida saqlaydi: har bir
 
 Barcha manbalar, holati bilan, [SOURCES.md](SOURCES.md) da. Bu fayllar qanday yaratilgani [REPRODUCE.md](REPRODUCE.md) da.
 
-Bu repozitoriy manbalarni tasvirlaydi; u huquqiy maslahat emas va hali huquqiy matnni oʻz ichiga olmaydi.
+Bu repozitoriy huquqiy maslahat emas; muhim narsa uchun matnni Lex.uz da oʻqing.
 ## Vizualizatsiyalar
 
 - [visualisations/](visualisations/): bu repozitoriydan chizilgan diagrammalar. Hali chizilmagan.
